@@ -1,11 +1,94 @@
-# AI Journey
+# AI Journey — শূন্য থেকে আজ পর্যন্ত
 
-A Bangla book-style guide to artificial intelligence — from its ancient roots to today. Thirty chapters with story narration, illustrations, quizzes, a code lab, and a practical section on AI with drones and ESP32.
+**বাংলায় লেখা একটি পূর্ণাঙ্গ AI বই** — প্রাচীন যুগের স্বপ্ন থেকে আজকের বড় মডেল পর্যন্ত, গল্পের ঢঙে, হাতে-কলমে কোডসহ।
 
-Read it live: https://muhammadnabin.github.io/AI-Journey-Story/
+*A complete book on artificial intelligence, written in Bangla — from ancient dreams to today's large models, told as a story, with hands-on code.*
 
-Vibe By Nabin
+### 📖 Read it live
+
+**https://muhammadnabin.github.io/AI-Journey-Story/**
+
+No install, no sign-up — open the link and start reading or listening, on phone or PC.
+
+![AI Journey](assets/hero.webp)
+
+## এই বইয়ে যা আছে · What's inside
+
+- **৩০টি অধ্যায়** — AI-র জন্ম, Turing ও Dartmouth 1956, AI Winter, Transformer, বড় মডেল তৈরি, GPU/TPU, Multimodal, Prompt Engineering, সত্যি ঘটনা ও কেস স্টাডি, Marvel–Doraemon বনাম বাস্তব AI, আর ChatGPT, Claude, Grok, Meta ও Muse-এর যাত্রা
+- **গল্পে শোনো** — প্রতিটি অধ্যায়ের বাংলা অডিও গল্প; একবার শুরু করলে অধ্যায় থেকে অধ্যায়ে নিজে নিজেই চলতে থাকে, সঙ্গে অটো-স্ক্রল
+- **Deep Code Lab** — perceptron, backpropagation, attention, BPE tokenizer আর ESP32-তে লোকাল মডেল, নিজে কোড লিখে বোঝার জন্য
+- **হাতে-কলমে Practical** — ESP32 আর ড্রোনে AI বসানোর গাইড
+- **প্রতি অধ্যায়ে কুইজ**, সত্যি ঘটনার বক্স, ছবি ও ডায়াগ্রাম
+- **শব্দকোষ ও সোর্স** — প্রতিটি তথ্যের পাশে ছোট করে সূত্র
+- **Timeline Poster** — প্রাচীন যুগ থেকে ২০৩০, এক পেজে পুরো যাত্রা
+
+## সারসংক্ষেপ · The story in short
+
+এই বইটা একটা লম্বা যাত্রার গল্প — মানুষ কবে থেকে ভাবতে পারা যন্ত্রের স্বপ্ন দেখেছে, আর সেই স্বপ্ন আজ কোথায় এসে দাঁড়িয়েছে।
+
+শুরু প্রাচীন যুগে: গ্রিক পুরাণের ব্রোঞ্জের দৈত্য Talos, Aristotle-এর যুক্তির নিয়ম, Leibniz-এর হিসাব দিয়ে তর্ক মেটানোর স্বপ্ন — কম্পিউটার আসার হাজার বছর আগেই মানুষ মাথায় মেশিন বানিয়ে ফেলেছিল। তারপর আসেন Alan Turing, যিনি প্রথম প্রশ্নটা করেন — যন্ত্র কি ভাবতে পারে? ১৯৫৬ সালে Dartmouth-এ জন্ম নেয় "Artificial Intelligence" নামটা, প্রথম প্রোগ্রামগুলো লেখা হয়, সবাই ভাবে সব সমস্যার সমাধান হাতের কাছে। কিন্তু হাতে-লেখা নিয়ম দিয়ে বাস্তব দুনিয়া ধরা যায় না — আসে AI Winter, টাকা আর আগ্রহ দুটোই শুকিয়ে যায়, একবার নয়, বারবার।
+
+মোড় ঘোরে যখন যন্ত্র নিজে ডেটা থেকে প্যাটার্ন শিখতে শুরু করে। Neural network, তারপর ২০১৭ সালে Transformer — আজকের সব বড় মডেলের ইঞ্জিন। বইয়ে ধাপে ধাপে দেখানো হয়েছে একটা বড় মডেল কীভাবে তৈরি হয়, কোন ভাষায় কোড হয়, GPU/TPU কেন লাগে, আর ওয়েবসাইটে লিখলেই উত্তরটা আসে কীভাবে। এরপর আজকের দুনিয়া: ছবি-ভিডিও-অডিও বানানো Multimodal AI, ভালোভাবে AI ব্যবহারের কৌশল Prompt Engineering, সত্যি ঘটনা আর কেস স্টাডি, Marvel আর Doraemon-এর কল্পনার সঙ্গে বাস্তব AI-র তুলনা, আর ChatGPT, Claude, Grok, Meta ও Muse — এই কোম্পানিগুলোর যাত্রা শুরু হলো কীভাবে।
+
+শেষটা শুধু পড়া নয়, বানানো: Deep Code Lab-এ নিজে কোড লিখে perceptron থেকে attention পর্যন্ত, ESP32 আর ড্রোনে AI বসানোর Practical, আর নিজের মাঠে — সিমুলেশন, রোবটিক্স, এমবেডেড সিস্টেমে — AI নিয়ে এগিয়ে যাওয়ার রোডম্যাপ। এক কথায়: শূন্য থেকে আজ পর্যন্ত, আর আজ থেকে নিজে বানানো পর্যন্ত।
+
+## অধ্যায়সমূহ · Chapters
+
+| # | অধ্যায় |
+|---|--------|
+| ১ | AI মানে আসলে কী |
+| ২ | শূন্য থেকে শুরু — কম্পিউটারের আগেই স্বপ্নটা ছিল |
+| ৩ | Alan Turing — যে মানুষটা প্রথম প্রশ্নটা করল |
+| ৪ | Dartmouth 1956 — যেখানে AI নামটা পেল |
+| ৫ | প্রথম কোড, প্রথম প্রোগ্রাম |
+| ৬ | উত্থান, পতন, AI Winter |
+| ৭ | কারা বানাল — মানুষগুলোর গ্যালারি |
+| ৮ | মাইলফলক — Deep Blue থেকে আজকের এজেন্ট |
+| ৯ | প্যাটার্ন ধরে কীভাবে — ভেতরের গণিত |
+| ১০ | Transformer — আজকের সব মডেলের ইঞ্জিন |
+| ১১ | আজকের বড় মডেল তৈরি হয় কীভাবে |
+| ১২ | মডেলের ফাইল, এক্সটেনশন আর সাইজ |
+| ১৩ | কোন ভাষায় কোড হয় |
+| ১৪ | GPU, CPU, TPU, Nvidia বোর্ড |
+| ১৫ | ওয়েবসাইটে লিখলেই উত্তর আসে কীভাবে |
+| ১৬ | JARVIS, Ultron বনাম বাস্তব AI |
+| ১৭ | ব্যবহার, হুমকি, রিসোর্স আর ২০৩০ |
+| ১৮ | তোমার মাঠে AI — সিমুলেশন, ড্রোন, হ্যাকিং, সামরিক বট |
+| ১৯ | তুমি নিজে বানাবে কীভাবে |
+| ২০ | মাঝপথের মানচিত্র আর পরের ৯০ দিন |
+| ২১ | বিশ্বের সেরা AI বইগুলো |
+| ২২ | বিজ্ঞানীদের হল অব ফেম |
+| ২৩ | অসম্ভব সম্ভব — সত্যি বনাম গুজব |
+| ২৪ | ল্যাঙ্গুয়েজ মডেল কেন এত শক্তিশালী হচ্ছে |
+| ২৫ | Classical ML, গণিতের ভিত্তি, RAG ও Agent |
+| ২৬ | Multimodal — ছবি, ভিডিও, অডিও |
+| ২৭ | Prompt Engineering |
+| ২৮ | সত্যি ঘটনা ও কেস স্টাডি |
+| ২৯ | Marvel, Doraemon আর বাস্তব AI |
+| ৩০ | কোম্পানিগুলোর যাত্রা — ChatGPT, Claude, Grok, Meta, Muse |
+
+এর সঙ্গে আছে Deep Code Lab, ESP32 ও ড্রোনের Practical, শব্দকোষ ও সোর্স, আর Timeline Poster।
+
+## কীভাবে পড়বে · How to read
+
+1. লাইভ লিংকটা খোলো — বইটা সরাসরি ব্রাউজারেই চলবে।
+2. পাশের **☰ সূচিপত্র** বোতামে যেকোনো অধ্যায়ে যাও, বইয়ের ভেতরে সার্চও করা যায়।
+3. **গল্পে শোনো** চাপ দিলে অধ্যায়টা গল্পের মতো শোনাবে, আর নিজে নিজেই পরের অধ্যায়ে এগিয়ে যাবে।
+
+## Tech stack
+
+একটিমাত্র static page — HTML, CSS আর vanilla JavaScript, কোনো build step নেই। ছবি `assets/`-এ, গল্পের অডিও `assets/audio/`-তে, আর পুরো বইটা GitHub Pages থেকে live।
+
+```
+index.html        — the whole book (30 chapters + labs)
+assets/           — illustrations
+assets/audio/     — Bangla story narration (34 tracks)
+```
+
+## Licence
+
+এই বইয়ের লেখা © 2026 Muhammad Nabin, সর্বস্বত্ব সংরক্ষিত। পড়া, লিংক শেয়ার করা আর কৃতিত্বসহ ছোট উদ্ধৃতি দেওয়া যাবে; কপি, পুনঃপ্রকাশ বা বাণিজ্যিক ব্যবহারের জন্য আগে লিখিত অনুমতি লাগবে। বিস্তারিত [LICENSE](LICENSE) ফাইলে।
 
 ---
 
-Author: Muhammad Nabin
+Vibe By Nabin · Muhammad Nabin
