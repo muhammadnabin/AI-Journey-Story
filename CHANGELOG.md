@@ -2,6 +2,17 @@
 
 All notable changes to AI Journey are recorded here. Versions use Mark numbering.
 
+## Mark 1.0.0 — 2026-12-24 update
+
+Responsive and reading-experience update, same Mark 1.0.0.
+
+- Fully responsive on phone, tablet and desktop; header/hero no longer cropped at any width, no horizontal overflow
+- Images compressed and lazy-loaded with width/height, portrait images height-capped on desktop
+- Reading progress saved in the browser — reopening resumes where you left off
+- In-book search, bookmark and highlight
+- Audio player: speed control, sleep timer, larger touch targets
+- Favicon and share-preview (Open Graph) meta added
+
 ## Mark 1.0.0 — 2026-12-23
 
 First public release of the book on GitHub Pages.

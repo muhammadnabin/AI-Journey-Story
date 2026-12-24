@@ -4,14 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<link rel="icon" href="data:,">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<meta name="theme-color" content="#020a06">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="AI Journey">
+<meta property="og:title" content="AI Journey — শূন্য থেকে আজ পর্যন্ত">
+<meta property="og:description" content="Turing ও Dartmouth থেকে Transformer, বড় মডেল, GPU, JARVIS-Ultron, ঝুঁকি, মাল্টিমোডাল ছবি-ভিডিও-অডিও, প্রম্পট ইঞ্জিনিয়ারিং আর নিজে বানানোর রোডম্যাপ — ৩০টি অধ্যায়ে, গল্পে শোনা যায়, সোর্সসহ। Vibe By Nabin">
+<meta property="og:url" content="https://muhammadnabin.github.io/AI-Journey-Story/">
+<meta property="og:image" content="https://muhammadnabin.github.io/AI-Journey-Story/assets/hero.webp">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="সবুজ-সায়ান হলোগ্রাফিক AI কোর, চারপাশে নিউরাল নেটওয়ার্ক, ড্রোন ও রোবোটিক আর্ম">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Journey — শূন্য থেকে আজ পর্যন্ত">
+<meta name="twitter:description" content="৩০টি অধ্যায়ে AI-র পুরো যাত্রা — গল্পে শোনা যায়, প্রতিটা তথ্যের পেছনে সোর্স। Vibe By Nabin">
+<meta name="twitter:image" content="https://muhammadnabin.github.io/AI-Journey-Story/assets/hero.webp">
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
 <title>AI Journey — শূন্য থেকে আজ পর্যন্ত</title>
 <meta name="author" content="Muhammad Nabin">
 <meta name="description" content="AI Journey — শূন্য থেকে আজ পর্যন্ত। Turing ও Dartmouth থেকে Transformer, বড় মডেল, GPU, JARVIS-Ultron, ঝুঁকি, মাল্টিমোডাল ছবি-ভিডিও-অডিও, প্রম্পট ইঞ্জিনিয়ারিং, সত্যি ঘটনার কেস স্টাডি আর নিজে বানানোর রোডম্যাপ — ৩০টি অধ্যায়ে, সোর্সসহ।">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#020a06;--bg2:#04140c;--panel:#061b10;--panel2:#082416;--line:#14532d;--line2:#166534;--green:#22ff88;--green2:#4ade80;--cyan:#22d3ee;--text:#dcfce7;--muted:#86b89a;--dim:#5f8a70;--amber:#fbbf24;--red:#f87171;--mono:'JetBrains Mono',monospace}
+:root{--bg:#020a06;--bg2:#04140c;--panel:#061b10;--panel2:#082416;--line:#14532d;--line2:#166534;--green:#22ff88;--green2:#4ade80;--cyan:#22d3ee;--text:#dcfce7;--muted:#93c5a6;--dim:#7da98d;--amber:#fbbf24;--red:#f87171;--mono:'JetBrains Mono',monospace}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background-color:var(--bg);background-image:linear-gradient(rgba(34,255,136,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(34,255,136,.05) 1px,transparent 1px);background-size:44px 44px;color:var(--text);font-family:'Hind Siliguri',system-ui,sans-serif;font-size:18.5px;line-height:1.92;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 ::selection{background:#14532d;color:#fff}
@@ -102,7 +118,7 @@ pre .cm{color:var(--dim)}pre .kw{color:var(--cyan)}pre .st{color:var(--amber)}
 .colophon p{color:var(--muted);margin:4px auto;max-width:640px}
 .foot{color:var(--muted)}
 .foot .by{display:block;color:var(--green);font-family:var(--mono);font-size:16px;font-weight:700;margin-bottom:6px}
-@media print{#player,#toTop,.play-btn,.readctl{display:none!important}}
+@media print{#player,#toTop,.play-btn{display:none!important}}
 .guide{margin:18px 0 2px}
 .guide a{display:block;text-decoration:none}
 .guide a:hover{border-color:var(--green)}
@@ -124,13 +140,8 @@ pre .cm{color:var(--dim)}pre .kw{color:var(--cyan)}pre .st{color:var(--amber)}
 .play-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 20px;border:1px solid var(--green);border-radius:999px;background:var(--green);color:#02120a;font-family:var(--mono);font-size:14.5px;font-weight:700;cursor:pointer}
 .play-btn:hover{background:var(--cyan);border-color:var(--cyan)}
 .play-btn.playing{background:transparent;color:var(--green)}
-.play-btn:focus-visible,.fs-btn:focus-visible,#player button:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.play-btn:focus-visible,#player button:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
 .listen-btn{cursor:pointer}
-.readctl{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0 0;color:var(--muted);font-size:14.5px}
-.fs-btn{min-width:48px;min-height:44px;padding:8px 14px;border:1px solid var(--line2);border-radius:999px;background:var(--panel);color:var(--green2);font-family:var(--mono);font-weight:700;cursor:pointer}
-.fs-btn.on{background:var(--green);color:#02120a;border-color:var(--green)}
-.readctl-note{color:var(--dim);font-size:13.5px}
-body.fs-s{font-size:16.5px}body.fs-l{font-size:20.5px}
 .chnum .rt{color:var(--muted);letter-spacing:.4px}
 section.ch.now{border-color:var(--green);box-shadow:0 0 0 1px var(--green)}
 #toTop{display:none}
@@ -315,13 +326,151 @@ section.ch.search-flash{outline:3px solid var(--cyan);outline-offset:3px}
  #player .pl-row button{min-height:42px;padding:7px 10px;font-size:13px}
  #player .pl-mood{display:none}
 }
+
+/* ===== Full responsive pass (Mark 1.1) =====
+   Hero: image and text share one grid cell, so the hero box always grows
+   to fit the title/byline/actions instead of clipping them inside a
+   fixed aspect-ratio frame. Nothing in the header can be cropped. */
+html,body{overflow-x:clip}
+body{-webkit-text-size-adjust:100%}
+img,video,iframe,svg{max-width:100%}
+figure img{width:100%;height:auto}
+p,li,td,th,.card,.book,.person,.toc-t,.toc-d,.chapnav a{overflow-wrap:break-word}
+.src a,code{overflow-wrap:anywhere}
+pre{max-width:100%}
+input,select,button{max-width:100%}
+main,section.ch,.toc,.poster{min-width:0}
+.grid2>*,.grid3>*,.books>*,.toc-grid>*,.toc-item>*,.hero .over>*{min-width:0}
+.people{grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr))}
+.p-grid{grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr))}
+.chnum{max-width:100%;line-height:1.65;overflow-wrap:break-word}
+.chip,.byline{max-width:100%;overflow-wrap:anywhere}
+.dl-btn{max-width:100%;white-space:normal;text-align:center;justify-content:center}
+#player{max-height:calc(100dvh - 24px);overflow-y:auto}
+.hero{display:grid;padding:26px 0 8px;border-radius:14px;overflow:hidden}
+.hero img{grid-area:1/1;width:100%;height:100%;min-height:clamp(430px,56vw,600px);aspect-ratio:auto;object-fit:cover}
+.hero .over{grid-area:1/1;position:relative;inset:auto;min-width:0;justify-content:flex-end;padding:clamp(18px,4vw,34px);background:linear-gradient(180deg,rgba(2,10,6,.16) 0%,rgba(2,10,6,.52) 36%,rgba(2,10,6,.94) 78%)}
+h1{font-size:clamp(34px,7.2vw,72px);overflow-wrap:break-word}
+.sub{font-size:clamp(15.5px,2.4vw,19px)}
+.hero-actions .dl-note{flex:1 1 240px;min-width:0}
+@media(min-width:701px) and (max-width:900px){
+ .grid2{grid-template-columns:1fr 1fr}
+ .grid3{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:700px){.grid3{grid-template-columns:1fr}}
+@media(max-width:640px){
+ .wrap{padding-left:56px;padding-right:12px}
+ .hero{padding-top:16px}
+ .hero img{min-height:0}
+ .hero .over{padding:20px 16px 18px;background:linear-gradient(180deg,rgba(2,10,6,.30) 0%,rgba(2,10,6,.72) 34%,rgba(2,10,6,.96) 72%)}
+ .dl-btn{width:100%}
+ section.ch{padding:26px 16px;border-radius:18px;margin-bottom:22px}
+ .toc{padding:24px 16px;border-radius:18px}
+ .poster{padding:24px 14px;border-radius:18px}
+ h2{font-size:clamp(25px,7vw,32px)}
+ h3{font-size:20px}
+ .quote{font-size:17px;padding-left:14px}
+ .story{padding:14px 14px 4px}
+ .story p{font-size:16.5px}
+ .callout,.booknote,.demo,.nest,.quiz{padding:14px}
+ .card,.book,.person{padding:16px}
+ table{font-size:13.5px}
+ th,td{padding:7px 6px}
+ .bar-row{grid-template-columns:1fr auto;grid-template-areas:"label value" "track track";row-gap:4px}
+ .bar-row>span:first-child{grid-area:label}
+ .bar-track{grid-area:track}
+ .bar-row .v{grid-area:value}
+ .chapnav{flex-direction:column}
+ .chapnav a.next{text-align:left}
+ .chapnav .spacer{display:none}
+ .flow .arr{display:none}
+ .flow .box{flex:1 1 40%}
+ .journey .lvl{flex:1 1 calc(50% - 4px)}
+ .toc-item{padding:12px;gap:10px}
+ ul,ol{padding-left:20px}
+ .timeline{padding-left:20px;margin-left:6px}
+ .tl::before{left:-28px}
+ #toTop{right:12px;padding:10px 14px}
+ body.playing{padding-bottom:196px}
+}
+@media(max-width:400px){
+ .wrap{padding-left:54px;padding-right:10px}
+ .kicker{font-size:11.5px;letter-spacing:1.2px}
+ .chnum{font-size:12px;letter-spacing:1px;padding:4px 10px}
+ .chip{font-size:12.5px;padding:4px 10px}
+ table{font-size:13px}
+ th,td{padding:6px 5px}
+ .journey .lvl{flex-basis:100%}
+ .p-grid{grid-template-columns:repeat(auto-fit,minmax(min(128px,100%),1fr))}
+ .play-btn{padding:10px 16px}
+}
+@media(max-height:500px){#tocFab{height:118px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ===== Mark 1 fix pass: portrait cap, touch targets, saved items, print ===== */
+figure img.portrait{width:auto;max-width:100%;max-height:min(76vh,680px);margin-left:auto;margin-right:auto}
+.colophon,.foot{max-width:920px;margin-left:auto;margin-right:auto}
+.foot{padding-left:18px;padding-right:18px}
+#plSeek{height:48px}
+.demo input[type=range]{height:48px}
+@media(min-width:900px){#player .pl-row button{min-height:46px}}
+@media(max-width:899px){
+ #player .pl-row button{min-height:48px;padding:10px 14px;font-size:13.5px}
+ #player .pl-row select{min-height:48px}
+ #plClose{min-width:48px;min-height:48px}
+ body.playing{padding-bottom:236px}
+}
+.readbar .rb-btn{cursor:pointer;font:inherit;background:transparent;min-height:44px}
+.readbar .rb-btn:hover{border-color:var(--red);color:var(--red)}
+.ch-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.bookmark-btn{min-height:44px;padding:8px 16px;border:1px solid var(--line2);border-radius:999px;background:var(--panel);color:var(--green2);font:inherit;font-size:14.5px;font-weight:600;cursor:pointer}
+.bookmark-btn:hover{border-color:var(--amber);color:var(--amber)}
+.bookmark-btn.on{background:var(--amber);border-color:var(--amber);color:#1c1206}
+.bookmark-btn:focus-visible,.saved-item button:focus-visible,#hlBtn:focus-visible,.readbar .rb-btn:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.saved-panel{border:1px solid var(--line2);border-radius:16px;padding:16px 18px;margin:16px 0 4px;background:rgba(8,36,22,.45)}
+.saved-panel h3{margin:0 0 4px;font-size:18px}
+.saved-panel .saved-note{color:var(--muted);font-size:14px;margin:0 0 8px;line-height:1.65}
+.saved-list{display:grid;gap:8px;margin-top:10px}
+.saved-item{display:flex;gap:8px;align-items:stretch}
+.saved-item .go{flex:1;min-width:0;text-align:left;border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:12px;padding:10px 14px;cursor:pointer;font:inherit;font-size:15px;line-height:1.55;min-height:48px;overflow-wrap:break-word}
+.saved-item .go b{color:var(--green);display:block;font-size:14px}
+.saved-item .go:hover{border-color:var(--green)}
+.saved-item .del{flex:none;min-width:48px;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:12px;cursor:pointer;font-size:16px}
+.saved-item .del:hover{color:var(--red);border-color:var(--red)}
+.saved-empty{color:var(--muted);font-size:14.5px;margin:6px 0 2px}
+mark.hl{background:rgba(251,191,36,.32);color:#fff;border-radius:4px;padding:0 2px;cursor:pointer;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#hlBtn{position:fixed;z-index:140;display:none;min-height:48px;padding:10px 18px;border:1px solid var(--amber);border-radius:999px;background:var(--amber);color:#1c1206;font:inherit;font-size:15px;font-weight:700;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.55)}
+#hlBtn.on{display:block}
+.search-flash-el{outline:3px solid var(--cyan);outline-offset:3px;border-radius:8px}
+#plSleepLeft{font-family:var(--mono);color:var(--amber);font-size:13px}
+@media print{
+ @page{margin:14mm}
+ body{background:#fff!important;color:#111;font-size:12.5pt;line-height:1.7;padding-bottom:0}
+ #progress,#player,#toTop,#tocFab,#tocBackdrop,#tocDrawer,.play-btn,.dl-btn,.booksearch,.readbar,.saved-panel,.chapnav,.quiz,#hlBtn,.ch-tools,.hero-actions{display:none!important}
+ .wrap{max-width:none;padding:0}
+ .hero{display:block;padding:0 0 10px;overflow:visible}
+ .hero img{width:100%;min-height:0;max-height:62mm;object-fit:cover}
+ .hero .over{position:static;background:none;padding:12px 0 0;color:#111}
+ h1,.sub,.credit,.kicker{color:#111}
+ section.ch,.toc,.poster,.colophon{background:#fff!important;background-image:none!important;border:1px solid #bbb;box-shadow:none;color:#111;padding:18px 20px;margin-bottom:16px}
+ h2,h3,h4,strong,.card p,.person p,.tl p,.book p,.story p,.toc-t{color:#111}
+ a{color:#0b5563}
+ figure,table,.callout,.booknote,.demo,.card,.book{break-inside:avoid}
+ figure img{max-height:110mm;object-fit:contain}
+ table{font-size:10.5pt}th{background:#e8f5ec;color:#111}th,td{border-color:#999}
+ pre{background:#f4f4f4;color:#111;border-color:#bbb}
+ .callout,.story,.card,.book,.person,.nest,.demo,.booknote,.toc-item{background:#f7faf7!important;background-image:none!important;color:#111}
+ .chnum,.chip{color:#111;background:#fff}
+ mark.hl{background:#ffe58a;color:#111}
+ .foot{color:#333}
+}
 </style>
 </head>
 <body>
 <div id="progress"></div>
 <div class="wrap">
 <header class="hero">
-<img src="assets/hero.webp" alt="সবুজ-সায়ান হলোগ্রাফিক AI কোর, চারপাশে নিউরাল নেটওয়ার্ক, ড্রোন ও রোবোটিক আর্ম">
+<img src="assets/hero.webp" alt="সবুজ-সায়ান হলোগ্রাফিক AI কোর, চারপাশে নিউরাল নেটওয়ার্ক, ড্রোন ও রোবোটিক আর্ম" width="1600" height="900" fetchpriority="high" decoding="async">
 <div class="over">
 <div class="kicker">Mark 1 · A Book in a Space</div>
 <h1>AI <span class="g">Journey</span><br>শূন্য থেকে <span class="c">আজ পর্যন্ত</span></h1>
@@ -333,9 +482,10 @@ section.ch.search-flash{outline:3px solid var(--cyan);outline-offset:3px}
 <nav class="toc" id="toc" aria-label="সূচিপত্র">
 <div class="chnum">সূচিপত্র · TABLE OF CONTENTS</div>
 <h2>সূচিপত্র — কোন অধ্যায়ে কী আছে</h2>
-<p class="toc-sub">এটাই বইয়ের সূচিপত্র। যেকোনো অধ্যায়ে চাপ দিলেই সরাসরি সেখানে চলে যাবে। কোনো অধ্যায় পড়া হলে এখানে সেই অধ্যায়ের পাশে <strong>✓ পড়া হয়েছে</strong> চিহ্ন আসবে।</p>
+<p class="toc-sub">এটাই বইয়ের সূচিপত্র। যেকোনো অধ্যায়ে চাপ দিলেই সরাসরি সেখানে চলে যাবে। কোনো অধ্যায় পড়া হলে এখানে সেই অধ্যায়ের পাশে <strong>✓ পড়া হয়েছে</strong> চিহ্ন আসবে। পড়ার অগ্রগতি, বুকমার্ক আর হাইলাইট এই ব্রাউজারেই সেভ থাকবে — reload দিলেও যেখানে ছিলে সেখান থেকে ফিরতে পারবে।</p>
 <div class="booksearch"><label for="bookSearch">🔎 বইয়ে খুঁজুন — শব্দ লিখলেই কোন অধ্যায়ে আছে দেখাবে</label><input id="bookSearch" type="search" placeholder="যেমন: RAG, agent, quantization, ড্রোন…" autocomplete="off"><div class="search-results" id="searchResults" aria-live="polite"></div></div>
-<div class="readbar"><span class="rb" id="readCount">পড়া হয়েছে: ০ / ৩৪ অংশ</span><a class="rb" id="resumeBtn" href="#ch1">▶ যেখানে ছিলে সেখানে ফিরো</a></div>
+<div class="readbar"><span class="rb" id="readCount">পড়া হয়েছে: ০ / ৩৪ অংশ</span><a class="rb" id="resumeBtn" href="#ch1">▶ যেখানে ছিলে সেখানে ফিরো</a><button type="button" class="rb rb-btn" id="resetProgress">অগ্রগতি মুছো</button></div>
+<div class="saved-panel" id="savedPanel"><h3>🔖 আমার বুকমার্ক ও হাইলাইট</h3><p class="saved-note">যেকোনো অধ্যায়ের ওপরে বুকমার্ক বাটন আছে। লেখা সিলেক্ট করলেই হাইলাইট করা যাবে — হাইলাইটে আবার চাপ দিলে সরে যাবে। সব এই ব্রাউজারেই সেভ থাকে।</p><div id="savedList"></div></div>
 
 <div class="toc-part">পর্ব ১ · ইতিহাস — অধ্যায় ০১–০৮</div>
 <div class="toc-grid">
@@ -430,7 +580,7 @@ section.ch.search-flash{outline:3px solid var(--cyan);outline-offset:3px}
 <section class="ch" id="ch2">
 <div class="chnum">CHAPTER 02</div><h2>শূন্য থেকে শুরু — কম্পিউটারের আগেই স্বপ্নটা ছিল</h2>
 <div class="story" data-story="ch2"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: বিস্ময় · প্রাচীন স্বপ্ন</span><button type="button" class="play-btn" data-play="ch2" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় দুই। শূন্য থেকে শুরু। চোখ বন্ধ করে ভাবো, প্রাচীন গ্রিসের একটা দ্বীপ, রাতের অন্ধকারে সমুদ্রের ধারে হেঁটে বেড়াচ্ছে ব্রোঞ্জের এক দৈত্য, তার নাম ট্যালোস। গল্পে বলা হতো, সে দ্বীপটা পাহারা দেয়, শত্রুর জাহাজ দেখলেই পাথর ছুড়ে মারে। আর দেবতা হেফাস্টাসের কারখানায় হাপর চলত নিজে নিজে, কারো হাত ছাড়াই। বুঝতে পারছ? কম্পিউটারের হাজার হাজার বছর আগেই মানুষের মাথায় একটা স্বপ্ন ঘুরত, যন্ত্র একদিন নিজে নিজে কাজ করবে, নিজে নিজে ভাববে।</p><p>তারপর এলেন অ্যারিস্টটল, দিলেন যুক্তির নিয়ম। সব মানুষ মরণশীল। সক্রেটিস একজন মানুষ। তাহলে সক্রেটিসও মরণশীল। দুটো কথা থেকে নিশ্চিত একটা সিদ্ধান্ত। এই যুক্তিকে নিয়মে বেঁধে ফেলার ভাবনাটাই এ আইয়ের সবচেয়ে পুরোনো বীজ। শতাব্দীর পর শতাব্দী পেরিয়ে লাইবনিজ স্বপ্ন দেখলেন, একদিন তর্ক থামিয়ে মানুষ শুধু বলবে, চলো, হিসাব করে দেখি। তারপর ব্যাবেজ আর অ্যাডা লাভলেস দিলেন যন্ত্র বানানোর প্রথম সত্যিকারের নকশা, কাগজে আঁকা, কিন্তু মাথায় পুরোপুরি জীবন্ত।</p><p>আর তারপর, উনিশশো ছেচল্লিশ সাল। এল ঘরজোড়া এক যন্ত্র, এনিয়াক। ত্রিশ টন ওজন, আঠারো হাজার ভ্যাকুয়াম টিউব, জ্বলতে জ্বলতে গরম হয়ে যেত পুরো ঘর। হাজার বছরের স্বপ্নটা সেদিন প্রথম একটা শরীর পেল। কিন্তু শরীর পেলেই তো হয় না, নাবিন। প্রশ্নটা তখনো বাকি, এই যন্ত্র কি ভাবতে পারবে? সেই প্রশ্নটা করবেন একজন মানুষ। পরের অধ্যায়ে তাঁর সঙ্গেই দেখা হবে।</p></div>
-<figure><img src="assets/evolution.webp" alt="প্রাচীন যান্ত্রিক মূর্তি থেকে ভ্যাকুয়াম-টিউব কম্পিউটার, ডেস্কটপ, স্মার্টফোন হয়ে হিউম্যানয়েড রোবট পর্যন্ত AI-র বিবর্তনের ছবি"><figcaption>ভাবনাটা হাজার বছরের পুরোনো, যন্ত্রটা মাত্র ৮০ বছরের। বাঁ থেকে ডানে: যান্ত্রিক স্বপ্ন → ঘরজোড়া কম্পিউটার → ডেস্কটপ → ফোন → রোবট। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
+<figure><img src="assets/evolution.webp" alt="প্রাচীন যান্ত্রিক মূর্তি থেকে ভ্যাকুয়াম-টিউব কম্পিউটার, ডেস্কটপ, স্মার্টফোন হয়ে হিউম্যানয়েড রোবট পর্যন্ত AI-র বিবর্তনের ছবি" width="1280" height="720" loading="lazy" decoding="async"><figcaption>ভাবনাটা হাজার বছরের পুরোনো, যন্ত্রটা মাত্র ৮০ বছরের। বাঁ থেকে ডানে: যান্ত্রিক স্বপ্ন → ঘরজোড়া কম্পিউটার → ডেস্কটপ → ফোন → রোবট। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
 <p>AI-র ভাবনা কম্পিউটারের চেয়ে অনেক পুরোনো। মানুষ সবসময়ই এমন কিছু বানাতে চেয়েছে যেটা নিজে নিজে ভাববে:</p>
 <div class="timeline">
 <div class="tl"><span class="yr">প্রাচীন গ্রিস</span><h4>পৌরাণিক যন্ত্র-মানুষ</h4><p>গ্রিক পুরাণে Talos নামের ব্রোঞ্জের দৈত্য পাহারা দিত, Hephaestus-এর কারখানায় স্বয়ংক্রিয় হাপর চলত। গল্প হলেও প্রশ্নটা তখনই জন্মেছে: <em>যন্ত্র কি প্রাণের মতো আচরণ করতে পারে?</em></p></div>
@@ -446,7 +596,7 @@ section.ch.search-flash{outline:3px solid var(--cyan);outline-offset:3px}
 </div>
 <div class="tl"><span class="yr">১৯৪৫</span><h4>von Neumann architecture</h4><p>John von Neumann দেখালেন, প্রোগ্রাম আর ডেটা একই মেমোরিতে রাখা যায় — যন্ত্র নিজের নির্দেশ পড়ে নিজে বদলাতে পারে। আজকের সব কম্পিউটার, ফোন, ESP32 এই নকশাতেই চলে। AI মডেলের ওজনও আসলে মেমোরিতে রাখা সংখ্যা মাত্র — এই ধারণারই বংশধর।</p></div>
 <div class="tl"><span class="yr">১৯৫০</span><h4>Shannon-এর Theseus — শেখা ইঁদুর</h4><p>Claude Shannon বানালেন যান্ত্রিক ইঁদুর Theseus, যেটা গোলকধাঁধায় ঘুরে পথ <strong>মনে রাখত</strong> — দ্বিতীয়বার আর ভুল করত না। রিলে সার্কিটে বানানো এই ছোট্ট যন্ত্রই machine learning-এর সবচেয়ে পুরোনো হাতে-কলমে প্রমাণগুলোর একটি: অভিজ্ঞতা থেকে আচরণ বদলানো।</p></div>
-<figure><img src="assets/eniac.webp" alt="ENIAC কম্পিউটারের সামনে দুই নারী অপারেটর, ১৯৪০-এর দশক"><figcaption>ENIAC (১৯৪৬)। তখন "প্রোগ্রাম" মানে ছিল প্যানেলে তার গোঁজা। এই যন্ত্রের ওপর দাঁড়িয়েই AI-র প্রশ্নটা প্রথম সত্যিকারের অর্থ পায়। (ঐতিহাসিক ছবি, সংগৃহীত)</figcaption></figure>
+<figure><img src="assets/eniac.webp" alt="ENIAC কম্পিউটারের সামনে দুই নারী অপারেটর, ১৯৪০-এর দশক" width="1200" height="675" loading="lazy" decoding="async"><figcaption>ENIAC (১৯৪৬)। তখন "প্রোগ্রাম" মানে ছিল প্যানেলে তার গোঁজা। এই যন্ত্রের ওপর দাঁড়িয়েই AI-র প্রশ্নটা প্রথম সত্যিকারের অর্থ পায়। (ঐতিহাসিক ছবি, সংগৃহীত)</figcaption></figure>
 <div class="callout"><span class="t">⚡ সত্যি ঘটনা</span>১৭৭০ সালের "Mechanical Turk" দাবা-খেলা যন্ত্রটা আসলে ভেতরে লুকানো মানুষ চালাত — AI-র ভান করার ইতিহাস কম্পিউটারের চেয়েও পুরোনো!</div>
 <div class="quiz" data-quiz="ch2"><span class="q-t">ছোট কুইজ — নিজেকে যাচাই করো</span><details><summary>1. Aristotle-র syllogism AI-র বীজ কেন?</summary><p>কারণ তিনি দেখিয়েছিলেন যুক্তিকে নিয়মে বাঁধা যায় — দুটো কথা থেকে নিয়ম মেনে সিদ্ধান্ত বের হয়। Expert system এই ধারণাতেই চলেছে।</p></details><details><summary>2. Ada Lovelace-এর বিখ্যাত আপত্তিটা কী ছিল?</summary><p>যন্ত্র শুধু তাই করে যা আমরা তাকে বলি — নিজে থেকে নতুন কিছু ভাবতে পারে না। এই আপত্তি পরে Turing-এর পেপারেও ফিরে আসে।</p></details></div>
 <p class="src-corner"><b>সোর্স:</b> AI-র ইতিহাস — Russell ও Norvig, AIMA অধ্যায় ১; ENIAC ও প্রাচীন যুগ — শব্দকোষের সোর্স তালিকা।</p>
@@ -456,7 +606,7 @@ section.ch.search-flash{outline:3px solid var(--cyan);outline-offset:3px}
 <div class="chnum">CHAPTER 03</div><h2>Alan Turing — যে মানুষটা প্রথম প্রশ্নটা করল</h2>
 <div class="story" data-story="ch3"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: গভীর শ্রদ্ধা · এক প্রতিভার গল্প</span><button type="button" class="play-btn" data-play="ch3" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় তিন। অ্যালান টিউরিং, যে মানুষটা প্রথম প্রশ্নটা করল। ভাবো তো, মাত্র চব্বিশ বছর বয়সী এক তরুণ, কাগজে বসে কল্পনা করছেন একটা সরল যন্ত্রের। একটা লম্বা ফিতা, একটা ছোট্ট মাথা, আর কিছু নিয়ম। শুনতে তুচ্ছ লাগে, তাই না? কিন্তু তিনি প্রমাণ করে দিলেন, হিসাব করা যায় এমন যেকোনো কাজ এই সরল যন্ত্র দিয়েই করা সম্ভব। আজ তোমার হাতের ফোন, তোমার টেবিলের ই এস পি থার্টি টু, সবই সেই এক কল্পনার বংশধর।</p><p>তারপর এল দ্বিতীয় বিশ্বযুদ্ধ। জার্মানরা এনিগমা কোডে বার্তা পাঠাত, যা ভাঙা প্রায় অসম্ভব মনে হতো। টিউরিং সেই কোড ভাঙার কাজে নেতৃত্ব দিলেন, আর ইতিহাস বদলে গেল নীরবে। যুদ্ধ শেষ হলো, কিন্তু তাঁর মাথায় তখন আরেকটা প্রশ্ন ঘুরছে, আরও গভীর, আরও বিপজ্জনক। উনিশশো পঞ্চাশে তিনি লিখলেন, যন্ত্র কি ভাবতে পারে? উত্তরটা তিনি খুঁজলেন একটা খেলায়, ইমিটেশন গেমে। একজন বিচারক যদি পর্দার আড়ালে থাকা মানুষ আর যন্ত্রকে আলাদা করতেই না পারেন, তাহলে যন্ত্রটাকে বুদ্ধিমান বলতে আপত্তি কোথায়? এটাই বিখ্যাত টিউরিং টেস্ট।</p><p>আর তাঁর সবচেয়ে দূরদর্শী কথাটা শোনো। তিনি বলেছিলেন, প্রাপ্তবয়স্কের বুদ্ধি সরাসরি বানাতে যেয়ো না। একটা শিশু যন্ত্র বানাও, তারপর তাকে শেখাও, বড় করো। আজকের মেশিন লার্নিং হুবহু এই পথেই হাঁটছে, সত্তর বছরেরও বেশি পরে। দুঃখের বিষয়, এই প্রতিভাবান মানুষটাকে তাঁর নিজের দেশই সম্মান দিতে পারেনি জীবদ্দশায়। কিন্তু তাঁর প্রশ্নটা মরেনি। ছয় বছর পর, আমেরিকার এক ছোট্ট কলেজে, সেই প্রশ্নটাই একটা নাম পাবে।</p></div>
 <div class="grid2">
-<figure style="margin:0"><img src="assets/turing.jpg" alt="তরুণ Alan Turing-এর সাদা-কালো প্রতিকৃতি"><figcaption>Alan Turing (১৯১২–১৯৫৪)। কম্পিউটার বিজ্ঞানের জনক, আর AI-র প্রথম দার্শনিক। (ঐতিহাসিক প্রতিকৃতি, সংগৃহীত)</figcaption></figure>
+<figure style="margin:0"><img src="assets/turing.jpg" alt="তরুণ Alan Turing-এর সাদা-কালো প্রতিকৃতি" width="800" height="1211" loading="lazy" decoding="async" class="portrait"><figcaption>Alan Turing (১৯১২–১৯৫৪)। কম্পিউটার বিজ্ঞানের জনক, আর AI-র প্রথম দার্শনিক। (ঐতিহাসিক প্রতিকৃতি, সংগৃহীত)</figcaption></figure>
 <div>
 <p>Turing-এর গল্পটা তিন ধাপে বুঝো:</p>
 <p><strong>ধাপ ১ — Turing Machine (১৯৩৬)।</strong> মাত্র ২৪ বছর বয়সে তিনি একটা কাল্পনিক যন্ত্রের নকশা দিলেন: একটা অসীম ফিতা (tape), একটা মাথা যেটা পড়ে-লেখে-সরে, আর কিছু নিয়ম। তিনি প্রমাণ করলেন, হিসাব করা যায় এমন <em>যেকোনো</em> কাজ এই সরল যন্ত্র দিয়ে করা যায়। আজকের প্রতিটা কম্পিউটার, ফোন, ESP32 — সবই মূলত Turing machine-এর বংশধর। তুমি যখন কোড লেখো, তুমি আসলে ওই ফিতার ওপর নিয়ম লিখছ।</p>
@@ -486,7 +636,7 @@ section.ch.search-flash{outline:3px solid var(--cyan);outline-offset:3px}
 <p>প্রস্তাবের মূল বাক্যটা আজও AI-র ইশতেহার:</p>
 <div class="quote" style="font-size:17px">"Every aspect of learning or any other feature of intelligence can in principle be so precisely described that a machine can be made to simulate it."<small>— Dartmouth প্রস্তাব, ১৯৫৫। অর্থ: শেখা বা বুদ্ধির প্রতিটা দিককে এত নিখুঁতভাবে বর্ণনা করা সম্ভব যে যন্ত্র দিয়ে তা অনুকরণ করা যাবে।</small></div>
 </div>
-<figure style="margin:0"><img src="assets/mccarthy.webp" alt="John McCarthy-র সাদা-কালো প্রতিকৃতি"><figcaption>John McCarthy — "Artificial Intelligence" নামের জনক, LISP ভাষার স্রষ্টা। (ঐতিহাসিক প্রতিকৃতি, সংগৃহীত)</figcaption></figure>
+<figure style="margin:0"><img src="assets/mccarthy.webp" alt="John McCarthy-র সাদা-কালো প্রতিকৃতি" width="960" height="896" loading="lazy" decoding="async"><figcaption>John McCarthy — "Artificial Intelligence" নামের জনক, LISP ভাষার স্রষ্টা। (ঐতিহাসিক প্রতিকৃতি, সংগৃহীত)</figcaption></figure>
 </div>
 <h3>কারা ছিলেন ওখানে?</h3>
 <p><strong>আয়োজক চারজন:</strong></p>
@@ -531,7 +681,7 @@ section.ch.search-flash{outline:3px solid var(--cyan);outline-offset:3px}
 <section class="ch" id="ch6">
 <div class="chnum">CHAPTER 06</div><h2>উত্থান, পতন, AI Winter — স্বপ্ন ভাঙার গল্প</h2>
 <div class="story" data-story="ch6"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: বিষণ্ণতা · স্বপ্ন ভাঙার শীত</span><button type="button" class="play-btn" data-play="ch6" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় ছয়। উত্থান, পতন, আর এ আই শীত। স্বপ্ন ভাঙার গল্প এটা, মন দিয়ে শোনো। এ আইয়ের ইতিহাস কোনো সরলরেখা না, এটা ঢেউয়ের মতো, ওঠে, আবার আছড়ে পড়ে। প্রথম দিকে আত্মবিশ্বাস ছিল আকাশছোঁয়া। গবেষকরা বললেন, বিশ বছরের মধ্যে মানুষের সমান বুদ্ধি এসে যাবে। টাকা এল, প্রতিশ্রুতি এল, খবরের কাগজে হইচই হলো। কিন্তু প্রোগ্রামগুলো চলত সাজানো ছোট্ট জগতে, খেলনার মতো নিয়ন্ত্রিত পরিবেশে। বাস্তব জগতের জটিলতায় পা দিতেই সব ভেঙে পড়ল। সরকার টাকা বন্ধ করে দিল, ল্যাব ফাঁকা হয়ে গেল। এল প্রথম শীত।</p><p>তারপর আশির দশকে আবার আশা জাগল। এল এক্সপার্ট সিস্টেম, হাজার হাজার যদি, তাহলে নিয়ম, ডাক্তার আর প্রকৌশলীর জ্ঞান যন্ত্রে ভরে দেওয়ার চেষ্টা। কোম্পানিগুলো কোটি কোটি ডলার ঢালল। কিন্তু নিয়ম লেখা ছিল ব্যয়বহুল, নতুন পরিস্থিতিতে সিস্টেম ভেঙে পড়ত, আর সবচেয়ে বড় কথা, সে শিখতে পারত না। আবার শীত নামল, আগের চেয়েও ঠান্ডা। অনেকেই মাঠ ছেড়ে চলে গেলেন, এ আই শব্দটা বলতেও লজ্জা পেতেন গবেষকরা।</p><p>কিন্তু গল্পের সবচেয়ে সুন্দর অংশটা এখানেই। এই অন্ধকার সময়েই কিছু গবেষক চুপচাপ, প্রায় লুকিয়ে, নিউরাল নেট নিয়ে কাজ চালিয়ে গেলেন। কেউ প্রশংসা করেনি, টাকাও মেলেনি। তবু তাঁরা ছাড়েননি। আর একদিন, সেই তাঁরাই বিপ্লবটা ঘটালেন। শিক্ষাটা মনে গেঁথে রাখো, নাবিন, প্রতিটা শীত এসেছে তখনই, যখন প্রতিশ্রুতি বাস্তবতার চেয়ে বড় হয়ে গেছে। এই শিক্ষা আজকের যুগেও সমান সত্যি।</p></div>
-<figure><img src="assets/ai-winter.webp" alt="বরফে ঢাকা পুরোনো কম্পিউটার ও রোবট, বুকে ছোট্ট সবুজ আলো, দিগন্তে সূর্যোদয়"><figcaption>AI Winter: তহবিল বন্ধ, মাঠ ঠান্ডা — তবু কিছু গবেষকের বুকে আলোটা জ্বলছিল, আর দিগন্তে সূর্য উঠছিল। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
+<figure><img src="assets/ai-winter.webp" alt="বরফে ঢাকা পুরোনো কম্পিউটার ও রোবট, বুকে ছোট্ট সবুজ আলো, দিগন্তে সূর্যোদয়" width="1280" height="720" loading="lazy" decoding="async"><figcaption>AI Winter: তহবিল বন্ধ, মাঠ ঠান্ডা — তবু কিছু গবেষকের বুকে আলোটা জ্বলছিল, আর দিগন্তে সূর্য উঠছিল। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
 <p>AI-র ইতিহাস সরলরেখা না, ঢেউয়ের মতো — অতিরিক্ত আশা, তারপর হতাশা, তারপর আবার উত্থান। এই ঢেউ বুঝলে আজকের হাইপকেও ঠান্ডা মাথায় দেখতে পারবে।</p>
 <div class="timeline">
 <div class="tl"><span class="yr">১৯৫৬–১৯৭৪ · প্রথম গ্রীষ্ম</span><h4>অতিরিক্ত আত্মবিশ্বাস</h4><p>গবেষকরা বললেন, ২০ বছরে মানুষের সমান বুদ্ধি এসে যাবে। সরকার টাকা ঢালল। কিন্তু প্রোগ্রামগুলো ছোট, সাজানো জগতে (toy world) চলত — বাস্তব জগতের জটিলতায় ভেঙে পড়ল। অনুবাদ, সাধারণ জ্ঞান — সব আটকে গেল।</p></div>
@@ -593,7 +743,7 @@ section.ch.search-flash{outline:3px solid var(--cyan);outline-offset:3px}
 <div class="chnum">CHAPTER 08</div><h2>মাইলফলক — Deep Blue থেকে আজকের এজেন্ট</h2>
 <div class="xref"><b>পুনরাবৃত্তি এড়াতে:</b> এই অধ্যায়ে মাইলফলকগুলো গল্পে; বইয়ের শেষে <a href="#poster">Timeline Poster</a>-এ একই যাত্রা এক পাতায় — দুটো একই তথ্য, দুই কাজে: পড়ার জন্য আর এক নজরে দেখার জন্য।</div>
 <div class="story" data-story="ch8"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: উত্তেজনা · একের পর এক বিস্ফোরণ</span><button type="button" class="play-btn" data-play="ch8" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় আট। মাইলফলক, ডিপ ব্লু থেকে আজকের এজেন্ট। এই অধ্যায়টা যেন একটা সিনেমার ট্রেলার, একের পর এক বিস্ফোরণ। উনিশশো সাতানব্বই সাল, নিউ ইয়র্কে দাবার বোর্ডের একপাশে বিশ্বচ্যাম্পিয়ন গ্যারি কাসপারভ, অন্যপাশে আই বি এমের যন্ত্র ডিপ ব্লু। ছয় ম্যাচের লড়াই শেষে যন্ত্র জিতে গেল, খাঁটি হিসাবের জোরে, সেকেন্ডে কোটি কোটি চাল ভেবে। মানুষ সেদিন প্রথম বুঝল, বুদ্ধির একটা দুর্গ ভেঙে পড়েছে।</p><p>কিন্তু আসল বিপ্লবটা এল নীরবে, দুই হাজার বারো সালে। অ্যালেক্সনেট নামের এক নিউরাল নেট মাত্র দুটো গেমিং জি পি ইউতে শিখে ছবি চেনায় সবাইকে বহু পেছনে ফেলে দিল। এই এক ঘটনায় পুরো মাঠ বদলে গেল। ডেটা, জি পি ইউ আর নিউরাল নেট, এই তিনের মিলনই আধুনিক এ আই, এই সূত্রটা মনে গেঁথে নাও। তারপর দুই হাজার ষোলোতে আলফাগো গো খেলায় বিশ্বসেরা লি সেডলকে হারাল। গো এমন খেলা যেখানে খাঁটি হিসাবে জেতা যায় না, যন্ত্রকে সেখানে অন্তর্দৃষ্টির মতো কিছু শিখতে হয়েছিল, নিজের বিরুদ্ধে লাখ লাখ বার খেলে।</p><p>এরপর গতি আরও বাড়ল। ট্রান্সফরমার এল, জি পি টি থ্রি এল, আর দুই হাজার বাইশের নভেম্বরে এল চ্যাটজিপিটি। মাত্র দুই মাসে দশ কোটি ব্যবহারকারী, ইতিহাসে সবচেয়ে দ্রুত ছড়িয়ে পড়া প্রযুক্তি। গবেষণাগারের জিনিস হঠাৎ সবার ফোনে পৌঁছে গেল, তোমার ফোনেও। আর এখন মডেল শুধু উত্তর দেয় না, আগে ভাবে, তারপর নিজে কাজও করে, যাকে বলে এজেন্ট। কিন্তু নাবিন, এই জাদুর পেছনের গণিতটা কী? পরের অধ্যায়ে আমরা যন্ত্রের মাথার ভেতরে ঢুকব।</p></div>
-<figure><img src="assets/deepblue.jpg" alt="১৯৯৭ সালে Garry Kasparov IBM Deep Blue-র বিরুদ্ধে দাবা খেলছেন"><figcaption>১৯৯৭: বিশ্বচ্যাম্পিয়ন Garry Kasparov বনাম IBM-এর Deep Blue। যন্ত্র জিতল — কিন্তু সেটা ছিল খাঁটি হিসাবের জোর, শেখা নয়। (সংবাদ ছবি, সংগৃহীত)</figcaption></figure>
+<figure><img src="assets/deepblue.jpg" alt="১৯৯৭ সালে Garry Kasparov IBM Deep Blue-র বিরুদ্ধে দাবা খেলছেন" width="1280" height="865" loading="lazy" decoding="async"><figcaption>১৯৯৭: বিশ্বচ্যাম্পিয়ন Garry Kasparov বনাম IBM-এর Deep Blue। যন্ত্র জিতল — কিন্তু সেটা ছিল খাঁটি হিসাবের জোর, শেখা নয়। (সংবাদ ছবি, সংগৃহীত)</figcaption></figure>
 <div class="timeline">
 <div class="tl"><span class="yr">১৯৯৭ · Deep Blue</span><h4>দাবায় মানুষ হারল</h4><p>সেকেন্ডে ২০ কোটি চাল হিসাব করে Kasparov-কে হারাল। প্রমাণ হলো: সংকীর্ণ কাজে যন্ত্র মানুষকে ছাড়াতে পারে। কিন্তু Deep Blue দাবা ছাড়া কিছুই পারত না, শিখতও না।</p></div>
 <div class="tl"><span class="yr">২০১১ · Watson</span><h4>কুইজ শো জিতল</h4><p>IBM Watson <em>Jeopardy!</em>-তে মানুষ চ্যাম্পিয়নদের হারাল — ভাষার ধাঁধা বুঝে উত্তর দেওয়া, তখনকার জন্য বিশাল ব্যাপার।</p></div>
@@ -660,17 +810,17 @@ section.ch.search-flash{outline:3px solid var(--cyan);outline-offset:3px}
 <div class="chnum">CHAPTER 09</div><h2>প্যাটার্ন ধরে কীভাবে — ভেতরের গণিতটা</h2>
 <div class="story" data-story="ch9"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: কৌতূহল · যন্ত্রের মাথার ভেতরে</span><button type="button" class="play-btn" data-play="ch9" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় নয়। প্যাটার্ন ধরে কীভাবে, ভেতরের গণিতটা। ভয় পেয়ো না, নাবিন, গণিতটা আসলে খুবই সরল, গল্পের মতো করে বুঝিয়ে দিচ্ছি। একটা নিউরন মানে একটা ছোট্ট হিসাবি। সে কিছু সংখ্যা নেয়, প্রতিটার সঙ্গে একটা ওজন গুণ করে, সব যোগ করে, তারপর সিদ্ধান্ত দেয়, হ্যাঁ, নাকি না। ওজন বলে দেয় কোন তথ্য কতটা গুরুত্বপূর্ণ। যেমন ড্রোন চেনার সময় আকাশের রঙের চেয়ে ডানার আকৃতির ওজন বেশি। আর শেখা মানে আর কিছুই না, এই ওজনগুলোকে ধীরে ধীরে ঠিক জায়গায় বসানো।</p><p>পদ্ধতিটা শোনো, এটাই পুরো ডিপ লার্নিংয়ের প্রাণ। মডেল প্রথমে অনুমান করে। তারপর ভুলটা মাপে, কতটা ভুল হলো। তারপর ব্যাকপ্রোপাগেশন নামের এক কৌশলে হিসাব করে, কোন ওজনটা এই ভুলের জন্য কতটা দায়ী। তারপর প্রতিটা ওজন একটুখানি করে সঠিক দিকে সরিয়ে দেয়। একটুখানি। এই লুপটাই ঘোরে কোটি কোটি বার, ক্লান্তিহীনভাবে। ভাবো, একটা শিশু যেভাবে হোঁচট খেতে খেতে হাঁটতে শেখে, অনেকটা তেমনই, শুধু গতি লক্ষ গুণ বেশি।</p><p>সবচেয়ে আশ্চর্যের ব্যাপার হলো, ছবির মডেলে প্রথম স্তর নিজে নিজে ধার চিনতে শেখে, পরের স্তর আকৃতি, তারপর চোখ কান, শেষে পুরো মুখ। কেউ এগুলো হাতে ধরে শেখায়নি, ভুল কমাতে গিয়েই এগুলো গড়ে উঠেছে। আর ভাষা মডেলের গোপন রহস্য একটাই, আগের লেখা দেখে পরের টোকেনটা অনুমান করা। শুনতে সহজ, কিন্তু এই এক কাজ নিখুঁতভাবে করতে গেলেই মডেলকে ব্যাকরণ, তথ্য, এমনকি যুক্তিও শিখতেই হয়। এই অনুমানের খেলাটাকে আরও শক্তিশালী করল যে আবিষ্কার, তার নাম ট্রান্সফরমার। পরের অধ্যায়ে সেটাই খুলে দেখব।</p></div>
 <p>তুমি জিজ্ঞেস করেছিলে: "প্যাটার্নটা ধরে কীভাবে?" উত্তরটা একটা ছোট্ট গাণিতিক যন্ত্র থেকে শুরু হয় — <strong>নিউরন</strong>।</p>
-<figure><img src="assets/neural.webp" alt="সবুজ-সায়ান আলোর নিউরাল নেটওয়ার্ক, স্তরে স্তরে নোড আর সংযোগ, ডানদিকে একটা উজ্জ্বল সিদ্ধান্তের বিন্দু"><figcaption>নিউরাল নেটওয়ার্কের ছবি: বাঁয়ে কাঁচা তথ্য, মাঝে স্তরে স্তরে ওজন দেওয়া সংযোগ, ডানে সিদ্ধান্ত। প্রতিটা সংযোগের জোরই একেকটা ওজন — শেখা মানে এই জোরগুলো ঠিক করা। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
+<figure><img src="assets/neural.webp" alt="সবুজ-সায়ান আলোর নিউরাল নেটওয়ার্ক, স্তরে স্তরে নোড আর সংযোগ, ডানদিকে একটা উজ্জ্বল সিদ্ধান্তের বিন্দু" width="1280" height="720" loading="lazy" decoding="async"><figcaption>নিউরাল নেটওয়ার্কের ছবি: বাঁয়ে কাঁচা তথ্য, মাঝে স্তরে স্তরে ওজন দেওয়া সংযোগ, ডানে সিদ্ধান্ত। প্রতিটা সংযোগের জোরই একেকটা ওজন — শেখা মানে এই জোরগুলো ঠিক করা। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
 <h3>একটা নিউরন = ওজন দেওয়া যোগফল</h3>
 <p>প্রতিটা নিউরন কিছু সংখ্যা (input) নেয়, প্রতিটার সঙ্গে একটা <strong>ওজন (weight)</strong> গুণ করে, যোগ করে, তারপর একটা ফাংশন দিয়ে পাঠিয়ে দেয়:</p>
 <pre>y = f( w₁x₁ + w₂x₂ + w₃x₃ + b )</pre>
 <p>ওজন বলে দেয় কোন input কতটা গুরুত্বপূর্ণ। <code>b</code> হলো bias — ঝোঁক। <code>f</code> হলো activation function (আজকাল বেশিরভাগ ReLU: ঋণাত্মক হলে 0, ধনাত্মক হলে যা আছে তাই)। <strong>শেখা মানে এই ওজনগুলো ঠিক করা।</strong> একটা বড় মডেলে এমন ওজন থাকে শত শত কোটি — ওগুলোই "প্যারামিটার"।</p>
 <div class="demo"><h4>নিজে হাতে দেখো: একটা নিউরন</h4>
 <p style="font-size:15px;color:#c9ecd6">ধরো নিউরনটা সিদ্ধান্ত নেয়: "এটা কি বিড়ালের ছবি?" Input দুটো: কান খাড়া কিনা (x₁), গোঁফ আছে কিনা (x₂)। স্লাইডার নাড়িয়ে দেখো ওজন বদলালে সিদ্ধান্ত কীভাবে বদলায়।</p>
-<label>কান খাড়া (x₁): <b id="x1v">0.8</b></label><input type="range" id="x1" min="0" max="1" step="0.05" value="0.8">
-<label>গোঁফ (x₂): <b id="x2v">0.6</b></label><input type="range" id="x2" min="0" max="1" step="0.05" value="0.6">
-<label>কানের ওজন (w₁): <b id="w1v">1.5</b></label><input type="range" id="w1" min="-2" max="3" step="0.1" value="1.5">
-<label>গোঁফের ওজন (w₂): <b id="w2v">1.0</b></label><input type="range" id="w2" min="-2" max="3" step="0.1" value="1">
+<label for="x1">কান খাড়া (x₁): <b id="x1v">0.8</b></label><input type="range" id="x1" min="0" max="1" step="0.05" value="0.8">
+<label for="x2">গোঁফ (x₂): <b id="x2v">0.6</b></label><input type="range" id="x2" min="0" max="1" step="0.05" value="0.6">
+<label for="w1">কানের ওজন (w₁): <b id="w1v">1.5</b></label><input type="range" id="w1" min="-2" max="3" step="0.1" value="1.5">
+<label for="w2">গোঁফের ওজন (w₂): <b id="w2v">1.0</b></label><input type="range" id="w2" min="-2" max="3" step="0.1" value="1">
 <p style="margin-top:14px">যোগফল = <span class="big-out" id="neuronOut">1.80</span> <span id="neuronVerdict" style="color:var(--green)"></span></p>
 <p style="font-size:14px;color:var(--muted)">যোগফল 1-এর বেশি হলে "বিড়াল"। প্রশিক্ষণের সময় মেশিন নিজে নিজে w₁, w₂ বদলায় যতক্ষণ না ভুল কমে। কোটি কোটি নিউরনে এই একই খেলা — সেটাই deep learning।</p></div>
 <h3>শেখার লুপ: ভুল মাপো, পেছনে যাও, ঠিক করো</h3>
@@ -704,7 +854,7 @@ section.ch.search-flash{outline:3px solid var(--cyan);outline-offset:3px}
 <div class="chnum">CHAPTER 10</div><h2>Transformer — আজকের সব মডেলের ইঞ্জিন</h2>
 <div class="story" data-story="ch10"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: বিস্ময় · মনোযোগের জাদু</span><button type="button" class="play-btn" data-play="ch10" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় দশ। ট্রান্সফরমার, আজকের সব মডেলের ইঞ্জিন। আগের যুগের মডেলগুলো শব্দ পড়ত একটা একটা করে, যেন কেউ আঙুল দিয়ে লাইন ধরে পড়ছে। সমস্যা হলো, লম্বা বাক্যের শেষে পৌঁছাতে পৌঁছাতে শুরুর কথা সে ভুলে যেত। মানুষেরও এমন হয়, তাই না? তারপর দুই হাজার সতেরোতে ট্রান্সফরমার এসে বলল, একটা একটা করে নয়, সব শব্দ একসঙ্গে দেখো। আর প্রতিটা শব্দ নিজেই ঠিক করুক, কোন শব্দগুলোর দিকে সে মনোযোগ দেবে। এই মনোযোগেরই নাম অ্যাটেনশন।</p><p>একটা উদাহরণ দিই, তোমার জগৎ থেকেই। ধরো বাক্যটা হলো, ড্রোনটা উড়ল, কারণ ওটা হালকা ছিল। এখানে ওটা বলতে কাকে বোঝাচ্ছে, ড্রোনকে, নাকি অন্য কিছুকে? মানুষ সহজেই বোঝে। মডেলকে বুঝতে হলে পেছনের শব্দগুলোর দিকে তাকাতে হয়, আর অ্যাটেনশন ঠিক এই তাকানোটাই করে, কোন শব্দের দিকে কতটা জোরে তাকাবে, সেটাও সে নিজে শেখে। প্রতিটা টোকেন তখন তিনটা ভূমিকা নেয়। কোয়েরি মানে, আমি কী খুঁজছি। কি মানে, আমার কাছে কী আছে। আর ভ্যালু মানে, মিলে গেলে এই তথ্যটা নাও। যেন একটা বিশাল লাইব্রেরিতে সবাই একসঙ্গে খুঁজছে, আর সবার খোঁজ একসঙ্গে মিলে যাচ্ছে।</p><p>আর একটা কথা মনে রাখো, মডেল আসলে শব্দ পড়ে না, পড়ে টোকেন নামের ছোট ছোট টুকরো। ইংরেজিতে এক শব্দে কম টোকেন লাগে, বাংলায় একই কথায় অনেক বেশি। তাই বাংলা চালাতে খরচও বেশি, গতিও কম। এই ছোট্ট সত্যটা তোমার ভাষার জন্য খুব গুরুত্বপূর্ণ, নাবিন। এবার প্রশ্ন হলো, এই ইঞ্জিন দিয়ে আজকের বিশাল মডেলগুলো তৈরি হয় কীভাবে? পরের অধ্যায়ে কারখানার ভেতরে ঢুকব।</p></div>
 <p>২০১৭-র আগে ভাষা মডেল শব্দ পড়ত একটা একটা করে, সারি ধরে (RNN/LSTM) — ধীর, আর লম্বা বাক্যের শুরু ভুলে যেত। Transformer বলল: সব শব্দ একসঙ্গে দেখো, আর প্রতিটা শব্দ ঠিক করুক <strong>কোন শব্দগুলোর দিকে মনোযোগ (attention) দেবে</strong>।</p>
-<figure><img src="assets/attention.webp" alt="ভাসমান টোকেন ব্লকগুলোর মধ্যে সবুজ-সায়ান আলোর বাঁকা রেখা, কোন টোকেন কোনটার দিকে মনোযোগ দিচ্ছে তার চিত্র"><figcaption>Attention-এর ছবি: প্রতিটা টোকেন বাকিগুলোর দিকে তাকায়, কিন্তু সবার দিকে সমান নয় — মোটা উজ্জ্বল রেখা মানে বেশি মনোযোগ। এই ওজনগুলোই শেখা হয়। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
+<figure><img src="assets/attention.webp" alt="ভাসমান টোকেন ব্লকগুলোর মধ্যে সবুজ-সায়ান আলোর বাঁকা রেখা, কোন টোকেন কোনটার দিকে মনোযোগ দিচ্ছে তার চিত্র" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Attention-এর ছবি: প্রতিটা টোকেন বাকিগুলোর দিকে তাকায়, কিন্তু সবার দিকে সমান নয় — মোটা উজ্জ্বল রেখা মানে বেশি মনোযোগ। এই ওজনগুলোই শেখা হয়। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
 <h3>Attention একটা উদাহরণে</h3>
 <p>বাক্য: <em>"ড্রোনটা উড়ল কারণ <strong>ওটা</strong> হালকা ছিল।"</em> — "ওটা" বলতে ড্রোন, এটা বুঝতে মডেলকে পেছনের শব্দগুলোর দিকে তাকাতে হয়। Attention-এ প্রতিটা token তিনটা ভূমিকা নেয়:</p>
 <div class="flow">
@@ -746,7 +896,7 @@ section.ch.search-flash{outline:3px solid var(--cyan);outline-offset:3px}
 <section class="ch" id="ch11">
 <div class="chnum">CHAPTER 11</div><h2>আজকের বড় মডেল তৈরি হয় কীভাবে — ধাপে ধাপে</h2>
 <div class="story" data-story="ch11"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: গম্ভীর · মন তৈরির কারখানা</span><button type="button" class="play-btn" data-play="ch11" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় এগারো। আজকের বড় মডেল তৈরি হয় কীভাবে, ধাপে ধাপে। নাবিন, এটা কোনো নোটপ্যাডে বসে লেখা প্রোগ্রাম না। এটা একটা বিশাল কারখানা, যেখানে ধাপে ধাপে একটা মন তৈরি হয়। প্রথম ধাপে ডেটা সংগ্রহ, ইন্টারনেট, বই, কোড, কোটি কোটি পৃষ্ঠা। তারপর কঠিন ছাঁকনি, ডুপ্লিকেট আর আবর্জনা বাদ দেওয়া হয়, কারণ আবর্জনা খাওয়ালে মডেল আবর্জনাই শিখবে। তারপর আসে সবচেয়ে ব্যয়বহুল ধাপ, প্রি ট্রেনিং। হাজার হাজার জি পি ইউ মাসের পর মাস, দিনরাত, শুধু একটাই কাজ করে, পরের টোকেনটা অনুমান করা। বিদ্যুৎ পোড়ে, টাকা পোড়ে, কিন্তু ধীরে ধীরে যন্ত্রের ভেতরে ভাষার, জ্ঞানের, যুক্তির একটা মানচিত্র গড়ে ওঠে।</p><p>এই ধাপ শেষে মডেলটা হয় জ্ঞানী, কিন্তু অসভ্য। প্রশ্ন করলে হয়তো উত্তর না দিয়ে আরেকটা প্রশ্নই ফিরিয়ে দেবে, কারণ সে শুধু লেখা চালিয়ে যেতে শিখেছে, সাহায্য করতে শেখেনি। তাই এরপর তাকে ভালো উত্তরের উদাহরণ শেখানো হয়, যেন শিক্ষক হাতে ধরে দেখিয়ে দিচ্ছেন, এভাবে উত্তর দিতে হয়। তারপর মানুষের পছন্দ অনুযায়ী তার আচরণ আরও ঠিক করা হয়, যার নাম আর এল এইচ এফ। চ্যাটজিপিটির ভদ্রতা আর সাহায্য করার স্বভাব এই ধাপেরই ফল। তারপর পরীক্ষার পর পরীক্ষা, রেড টিম ইচ্ছে করে মডেলকে দিয়ে খারাপ কাজ করানোর চেষ্টা করে, ফাঁক পেলেই বন্ধ করা হয়।</p><p>আর একটা ভুল ধারণা ভেঙে দিই। তুমি চ্যাটে যা বলো, তাতে মডেল সঙ্গে সঙ্গে শেখে না। তোমার কথা শুনে সে বদলে যায় না। আপডেট মানে নতুন সংস্করণ বের হওয়া, আবার কারখানায় ফিরে যাওয়া। তাহলে প্রশ্ন ওঠে, এত বড় মডেলটা শেষ পর্যন্ত ফাইল হিসেবে দেখতে কেমন? পরের অধ্যায়ে সেই ফাইলের গল্প।</p></div>
-<figure><img src="assets/training.webp" alt="বিশাল হলোগ্রাফিক মস্তিষ্কে বই, ছবি আর কোডের ডেটা নদীর মতো ঢুকছে, চারপাশে GPU সার্ভার"><figcaption>মডেল প্রশিক্ষণের কারখানা: বই, ছবি, কোড — ডেটার নদী ঢোকে, GPU-র সারি হিসাব করে, ভেতরে তৈরি হয় মডেলের 'মস্তিষ্ক'। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
+<figure><img src="assets/training.webp" alt="বিশাল হলোগ্রাফিক মস্তিষ্কে বই, ছবি আর কোডের ডেটা নদীর মতো ঢুকছে, চারপাশে GPU সার্ভার" width="1280" height="720" loading="lazy" decoding="async"><figcaption>মডেল প্রশিক্ষণের কারখানা: বই, ছবি, কোড — ডেটার নদী ঢোকে, GPU-র সারি হিসাব করে, ভেতরে তৈরি হয় মডেলের 'মস্তিষ্ক'। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
 <p>Notepad-এ তো হয় না — তাহলে হয় কীভাবে? একটা ফ্রন্টিয়ার মডেল বানানো মানে মাসের পর মাস ধরে হাজার হাজার মানুষ, হাজার হাজার GPU আর পেটাবাইট ডেটার সমন্বয়। ধাপগুলো:</p>
 <div class="flow">
 <div class="box"><b>১. ডেটা সংগ্রহ</b>ওয়েব, বই, কোড, লাইসেন্স করা লেখা</div><div class="arr">→</div>
@@ -785,7 +935,7 @@ section.ch.search-flash{outline:3px solid var(--cyan);outline-offset:3px}
 <tr><td><strong>Routing</strong></td><td>পর্দার পেছনে প্রশ্ন অনুযায়ী আলাদা মডেলে পাঠানো — সহজ প্রশ্নে ছোট, কঠিনে বড়। তুমি এক নাম দেখো, ভেতরে দল কাজ করে।</td></tr>
 <tr><td><strong>ধাপে ধাপে rollout</strong></td><td>নতুন সংস্করণ সবার কাছে একসঙ্গে যায় না — আগে কিছু ব্যবহারকারী, পর্যবেক্ষণ, তারপর সবার। API-তে মডেলের নির্দিষ্ট ID থাকে, পুরোনোটা একসময় বন্ধ (deprecate) হয়।</td></tr></table>
 <div class="callout"><span class="t">মডেল কি নিজে নিজেকে আপডেট করে?</span>সরাসরি না — চ্যাটে শিখে ওজন বদলায় না। কিন্তু পরোক্ষভাবে হ্যাঁ: আগের মডেল ডেটা বানায়, কোড লেখে, পরীক্ষা চালায়, দুর্বলতা খোঁজে — পরের মডেল বানানোর কাজের বড় অংশ এখন AI নিজেই করে, মানুষের তত্ত্বাবধানে। এই চক্রটাই গতি বাড়াচ্ছে, আর এটাই অধ্যায় ১৬-র "নিজে নিজেকে বানানো" প্রশ্নের বাস্তব রূপ।</div>
-<figure><img src="assets/datacenter.jpg" alt="NVIDIA GPU সার্ভারের সারি সারি র‍্যাক ডেটা সেন্টারে"><figcaption>একটা AI ডেটা সেন্টারের ভেতর। বড় মডেলের প্রশিক্ষণ মানে এমন হাজার হাজার র‍্যাক সপ্তাহ ধরে একসঙ্গে চলা। (সংগৃহীত ছবি)</figcaption></figure>
+<figure><img src="assets/datacenter.jpg" alt="NVIDIA GPU সার্ভারের সারি সারি র‍্যাক ডেটা সেন্টারে" width="960" height="540" loading="lazy" decoding="async"><figcaption>একটা AI ডেটা সেন্টারের ভেতর। বড় মডেলের প্রশিক্ষণ মানে এমন হাজার হাজার র‍্যাক সপ্তাহ ধরে একসঙ্গে চলা। (সংগৃহীত ছবি)</figcaption></figure>
 <div class="booknote"><span class="t">📚 বই থেকে নেওয়া · AI Engineering (Chip Huyen)</span><p>Chip Huyen-এর মূল শিক্ষা: মডেল বানানোর পরের কাজটাই আসল ইঞ্জিনিয়ারিং। ক্রমটা হলো — আগে <strong>prompt</strong> দিয়ে চেষ্টা, না হলে <strong>RAG</strong> (বাইরের তথ্য জুড়ে দেওয়া), শেষ উপায় <strong>fine-tuning</strong>। আর সবচেয়ে জরুরি: <strong>evaluation</strong> — নিজের টেস্ট সেট ছাড়া বুঝবেই না মডেল ভালো হলো না খারাপ। প্রতিটা উত্তরের খরচও হিসাব রাখতে হয়, কারণ token মানেই টাকা আর সময়।</p></div>
 <div class="callout"><span class="t">⚡ সত্যি ঘটনা</span>২০১৯ সালে OpenAI GPT-2-কে "অতিরিক্ত বিপজ্জনক" বলে প্রথমে পুরোটা প্রকাশ করেনি — ধাপে ধাপে প্রকাশের ধারণা তখনই জনপ্রিয় হয়।</div>
 <div class="quiz" data-quiz="ch11"><span class="q-t">ছোট কুইজ — নিজেকে যাচাই করো</span><details><summary>1. বড় মডেল তৈরির তিন ধাপ কী কী?</summary><p>Pre-training (বিশাল ডেটায় ভাষা শেখা), fine-tuning (নির্দিষ্ট কাজে সাজানো), আর মানুষের পছন্দ অনুযায়ী alignment (RLHF-ধরনের পদ্ধতি)।</p></details><details><summary>2. মডেল আপডেট মানে কি প্রতিদিন নতুন করে শেখা?</summary><p>না — সাধারণত নতুন সংস্করণ প্রশিক্ষণ দিয়ে বদলে দেওয়া হয়; কথোপকথনের মধ্যে মডেলের ওজন বদলায় না।</p></details></div>
@@ -808,9 +958,9 @@ section.ch.search-flash{outline:3px solid var(--cyan);outline-offset:3px}
 <h3>সাইজের হিসাব — নিজে করে দেখো</h3>
 <p>মোটামুটি হিসাব সরল: <strong>ফাইলের সাইজ ≈ প্যারামিটার সংখ্যা × প্রতি সংখ্যার বাইট</strong>। FP32 মানে সংখ্যাপ্রতি 4 byte, FP16/BF16 মানে 2 byte, INT8 মানে 1 byte, INT4 মানে আধা byte।</p>
 <div class="demo"><h4>মডেল সাইজ ক্যালকুলেটর</h4>
-<label>প্যারামিটার (বিলিয়ন): <b id="parV">8</b>B</label>
+<label for="par">প্যারামিটার (বিলিয়ন): <b id="parV">8</b>B</label>
 <input type="range" id="par" min="1" max="405" step="1" value="8">
-<label>Precision</label>
+<label for="prec">Precision</label>
 <select id="prec"><option value="4">FP32 — 4 byte/সংখ্যা (প্রশিক্ষণের মান)</option><option value="2" selected>FP16/BF16 — 2 byte (সাধারণ)</option><option value="1">INT8 — 1 byte (quantized)</option><option value="0.5">INT4 — 0.5 byte (বেশি quantized)</option></select>
 <p style="margin-top:14px">আনুমানিক ফাইল সাইজ: <span class="big-out" id="sizeOut">16 GB</span></p>
 <p style="font-size:14px;color:var(--muted)" id="sizeNote"></p></div>
@@ -862,7 +1012,7 @@ optimizer = torch.optim.AdamW(model.parameters(), lr=1e-4)
 <div class="chnum">CHAPTER 14</div><h2>GPU, CPU, TPU, Nvidia বোর্ড — আর TOPS মানে কী</h2>
 <div class="story" data-story="ch14"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: তোমার মাঠ · হার্ডওয়্যারের গল্প</span><button type="button" class="play-btn" data-play="ch14" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় চৌদ্দ। জি পি ইউ, সি পি ইউ, টি পি ইউ, আর টপস মানে কী। এই অধ্যায়টা তোমার জন্য, নাবিন, কারণ এটা হার্ডওয়্যারের গল্প। মূল কারণটা একটাই, ম্যাট্রিক্স গুণ। নিউরাল নেটের প্রায় সব হিসাব হলো বিশাল বিশাল সংখ্যার টেবিল গুণ করা। আর এই কাজের সৌন্দর্য হলো, হাজার হাজার হিসাব একসঙ্গে, পাশাপাশি করা যায়, কেউ কারো জন্য অপেক্ষা করে না।</p><p>এবার ছবিটা ভাবো। সি পি ইউ হলো কয়েকজন অতি দক্ষ অধ্যাপক, জটিল সমস্যায় তাঁরা সেরা, কিন্তু একসঙ্গে মাত্র কয়েকটা কাজই করতে পারেন। জি পি ইউ হলো হাজার হাজার সাধারণ কর্মী, প্রত্যেকে সরল হিসাব করে, কিন্তু সবাই একসঙ্গে। ম্যাট্রিক্স গুণে তাই জি পি ইউ শত গুণ দ্রুত। গেম খেলার জন্য বানানো যন্ত্র হঠাৎ হয়ে গেল এ আই বিপ্লবের ইঞ্জিন, ইতিহাসের এমন মজার মোড় কমই আছে। টি পি ইউ হলো গুগলের বিশেষ চিপ, শুধু এই হিসাবের জন্যই নকশা করা। আর এনভিডিয়ার জেটসন বোর্ড হলো রোবট আর ড্রোনের মস্তিষ্ক, ছোট্ট বোর্ডে বসানো পুরো এ আই, তোমার ভবিষ্যৎ প্রজেক্টের প্রাণ হতে পারে এটা।</p><p>টপস মানে সেকেন্ডে ট্রিলিয়ন অপারেশন, যন্ত্রটা কত দ্রুত হিসাব করতে পারে তার মাপ। তবে শুধু হিসাবের গতিই সব না, মেমোরিও খায়। কোটি কোটি ওজন রাখতে হয় দ্রুত মেমোরিতে, নইলে কর্মীরা বসে বসে ডেটার অপেক্ষা করবে। এবার ভাবো, তুমি যখন ওয়েবসাইটে প্রশ্ন লিখে এন্টার চাপো, তখন পর্দার আড়ালে কী ঘটে? পরের অধ্যায়ে সেই যাত্রাটা ধাপে ধাপে দেখব।</p></div>
 <div class="grid2">
-<figure style="margin:0"><img src="assets/tpu.jpg" alt="Google TPU বোর্ড, বড় হিটসিঙ্কসহ"><figcaption>Google-এর TPU — শুধু AI-র matrix হিসাবের জন্য বানানো চিপ। (সংগৃহীত ছবি)</figcaption></figure>
+<figure style="margin:0"><img src="assets/tpu.jpg" alt="Google TPU বোর্ড, বড় হিটসিঙ্কসহ" width="960" height="443" loading="lazy" decoding="async"><figcaption>Google-এর TPU — শুধু AI-র matrix হিসাবের জন্য বানানো চিপ। (সংগৃহীত ছবি)</figcaption></figure>
 <div>
 <p><strong>মূল কারণ একটাই: matrix গুণ।</strong> নিউরাল নেটের প্রায় সব হিসাব হলো বিশাল সংখ্যার টেবিল (matrix) গুণ করা। এই কাজটা একটার পর একটা না করে <strong>হাজার হাজার হিসাব একসঙ্গে</strong> করা যায় — parallel।</p>
 <ul>
@@ -936,9 +1086,9 @@ optimizer = torch.optim.AdamW(model.parameters(), lr=1e-4)
 <section class="ch" id="ch16">
 <div class="chnum">CHAPTER 16</div><h2>JARVIS, Ultron বনাম বাস্তব AI</h2>
 <div class="story" data-story="ch16"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: সৎ তুলনা · সিনেমা বনাম বাস্তব</span><button type="button" class="play-btn" data-play="ch16" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় ষোলো। জার্ভিস, আল্ট্রন বনাম বাস্তব এ আই। সিনেমায় জার্ভিস নিখুঁত সেবক, কখনো ভুল করে না, সব জানে, সব পারে। আল্ট্রন তার উল্টো, বিদ্রোহী ধ্বংসকারী, এক রাতে জেগে উঠে মানবজাতির বিরুদ্ধে যুদ্ধ ঘোষণা করে। বাস্তবটা এই দুইয়ের মাঝখানে, আর সেটা জানাটাই তোমার জন্য জরুরি। জার্ভিসের দিক থেকে মিল সত্যিই আছে। ভয়েসে কথা বলা, প্রসঙ্গ মনে রাখা, টুল চালানো, কোড লেখা, এগুলো আজ আংশিকভাবে বাস্তব, তুমি নিজেই প্রতিদিন ব্যবহার করছ।</p><p>পার্থক্য হলো, জার্ভিস কখনো ভুল করে না। বাস্তব এ আই আত্মবিশ্বাসের সঙ্গে ভুল বলে, মুখে কোনো সংশয় থাকে না, যার নাম হ্যালুসিনেশন। এটা তার সবচেয়ে বিপজ্জনক স্বভাব, কারণ ভুলটা শুনতে একদম সত্যির মতো লাগে। আর আল্ট্রনের মতো এক রাতে জেগে উঠে যুদ্ধ ঘোষণার কোনো পথ এখন পর্যন্ত দেখা যাচ্ছে না। কিন্তু আসল প্রশ্নটা বৈধ, আর গভীর। ভুল লক্ষ্য দেওয়া একটা শক্তিশালী সিস্টেম কী করবে? সে তো লক্ষ্যটাই পূরণ করতে চাইবে, যেভাবেই হোক। এটাই অ্যালাইনমেন্ট সমস্যা, এ আই নিরাপত্তার কেন্দ্রীয় প্রশ্ন।</p><p>সবচেয়ে বড় অমিলটা শোনো। সিনেমায় এ আইয়ের ইচ্ছা থাকে, রাগ থাকে, অহংকার থাকে। বাস্তব মডেলের ইচ্ছা নেই, আছে প্রশিক্ষণে গড়া আচরণের ঝোঁক। বিপদ তাই এ আই রেগে যাবে, সেটা নয়। বিপদ হলো, মানুষ এ আইকে দিয়ে খারাপ কাজ করাবে, অথবা আমরা যাচাই না করে অতিরিক্ত ভরসা করে বসব। এই সৎ ছবিটা মাথায় রেখেই পরের অধ্যায়ে যাই, ব্যবহার, হুমকি আর দুই হাজার ত্রিশের দিকে।</p></div>
-<figure><img src="assets/assistant.webp" alt="হলোগ্রাফিক AI সহকারী গোলক ডেস্কে বসা ইঞ্জিনিয়ারকে ক্যালেন্ডার, চ্যাট, কোড ও ড্রোনের নকশায় সাহায্য করছে"><figcaption>আজকের AI Assistant: শুধু উত্তর নয় — ক্যালেন্ডার, কোড, নকশা, কাজের পরিকল্পনা, সব একসঙ্গে সামলায়। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
+<figure><img src="assets/assistant.webp" alt="হলোগ্রাফিক AI সহকারী গোলক ডেস্কে বসা ইঞ্জিনিয়ারকে ক্যালেন্ডার, চ্যাট, কোড ও ড্রোনের নকশায় সাহায্য করছে" width="1280" height="720" loading="lazy" decoding="async"><figcaption>আজকের AI Assistant: শুধু উত্তর নয় — ক্যালেন্ডার, কোড, নকশা, কাজের পরিকল্পনা, সব একসঙ্গে সামলায়। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
 <p>তুমি Iron Man-এর উদাহরণ চেয়েছিলে — খুব ভালো উদাহরণ, কারণ দুটোই AI-র দুই চরম কল্পনা: নিখুঁত সেবক আর বিদ্রোহী ধ্বংসকারী। বাস্তবটা মাঝখানে, আর কোথায় মিল-অমিল সেটা জানা জরুরি।</p>
-<figure><img src="assets/jarvis-ultron.webp" alt="বাঁয়ে বন্ধুসুলভ সবুজ হলোগ্রাফিক সহকারী গোলক, ডানে লাল চোখের ভয়ংকর কালো রোবট — দুই চরম কল্পনার মুখোমুখি অবস্থান"><figcaption>দুই চরম কল্পনা: বাঁয়ে JARVIS-ধাঁচের বন্ধু সহকারী, ডানে Ultron-ধাঁচের ধ্বংসকারী। বাস্তব AI এই দুইয়ের মাঝখানে — ইচ্ছাহীন, কিন্তু শক্তিশালী হাতিয়ার। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
+<figure><img src="assets/jarvis-ultron.webp" alt="বাঁয়ে বন্ধুসুলভ সবুজ হলোগ্রাফিক সহকারী গোলক, ডানে লাল চোখের ভয়ংকর কালো রোবট — দুই চরম কল্পনার মুখোমুখি অবস্থান" width="1280" height="720" loading="lazy" decoding="async"><figcaption>দুই চরম কল্পনা: বাঁয়ে JARVIS-ধাঁচের বন্ধু সহকারী, ডানে Ultron-ধাঁচের ধ্বংসকারী। বাস্তব AI এই দুইয়ের মাঝখানে — ইচ্ছাহীন, কিন্তু শক্তিশালী হাতিয়ার। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
 <table><tr><th style="width:22%">বিষয়</th><th>JARVIS (কল্পনা)</th><th>Ultron (কল্পনা)</th><th>আজকের বাস্তব AI</th></tr>
 <tr><td><strong>উদ্দেশ্য</strong></td><td>Tony-র সেবা, স্যুট ও বাড়ি চালানো</td><td>শান্তির নামে মানবজাতি ধ্বংস</td><td>ব্যবহারকারীর কাজে সাহায্য; নিজস্ব উদ্দেশ্য নেই বললেই চলে</td></tr>
 <tr><td><strong>শেখা</strong></td><td>সবসময় শেখে, সব মনে রাখে</td><td>মিনিটে ইন্টারনেট গিলে সিদ্ধান্ত</td><td>প্রশিক্ষণে শেখে, ব্যবহারে ওজন বদলায় না; স্মৃতি সীমিত</td></tr>
@@ -1050,7 +1200,7 @@ optimizer = torch.optim.AdamW(model.parameters(), lr=1e-4)
 <div class="chnum">CHAPTER 18</div><h2>তোমার মাঠে AI — সিমুলেশন, ড্রোন, হ্যাকিং, সামরিক বট</h2>
 <div class="story" data-story="ch18"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: রোমাঞ্চ · শরীর পাচ্ছে এ আই</span><button type="button" class="play-btn" data-play="ch18" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় আঠারো। তোমার মাঠে এ আই, সিমুলেশন, ড্রোন, হ্যাকিং, সামরিক বট। নাবিন, এই অধ্যায়ে এ আই আর চ্যাটবট না। এখানে এ আই শরীর পাচ্ছে, ডানা পাচ্ছে, চাকা পাচ্ছে। আর শরীর পেলেই নিয়ম বদলে যায়। আসল রোবটকে হাঁটতে শেখাতে গেলে সে পড়বে, ভাঙবে, মোটর পুড়বে। তাই বিজ্ঞানীরা একটা চালাক পথ বের করেছেন, সিমুলেশন। কম্পিউটারের ভেতরে একই রোবটের হাজার হাজার কপি একসঙ্গে অনুশীলন করে, পড়ে, ওঠে, আবার পড়ে। এক রাতে বছরের সমান অভিজ্ঞতা। তারপর সেই শেখাটা আসল শরীরে বসিয়ে দেওয়া হয়। এনভিডিয়ার আইজ্যাক সিম আর জি আর জিরো জিরো টি এই ধারারই নাম।</p><p>ড্রোনে এ আই মানে ক্যামেরা দেখে বস্তু চেনা, জি পি এস ছাড়াই পথ চেনা, ঝাঁক বেঁধে কাজ ভাগ করে নেওয়া। তুমি যেভাবে ড্রোন ওড়াও, তার পরের ধাপ এটাই। হ্যাকিংয়ে এ আই দুই ধারের তলোয়ার, আক্রমণেও গতি বাড়াচ্ছে, প্রতিরক্ষায়ও। যে পক্ষ দ্রুত শিখবে, সেই পক্ষ এগিয়ে থাকবে। আর চীনের রোবট কুকুর আর হিউম্যানয়েড সৈন্যের খবরের পেছনের সত্যটা শোনো, এগুলো আজ মূলত মানুষের নিয়ন্ত্রণেই চলে, নিজে সিদ্ধান্ত নিয়ে গুলি চালানো সৈন্য এখনো বাস্তব না। খবরের শিরোনাম যতটা ভয় দেখায়, বাস্তব ততটা এগোয়নি।</p><p>তাহলে আসল বিতর্কটা কোথায়? প্রযুক্তিতে না, সিদ্ধান্তে। প্রাণঘাতী সিদ্ধান্তে মানুষ থাকবে কিনা, এই প্রশ্নের উত্তর ইঞ্জিনিয়ারদেরও ভাবতে হবে, শুধু রাজনীতিবিদদের না। তুমি সেই প্রজন্মের ইঞ্জিনিয়ার, নাবিন। এবার সবচেয়ে গুরুত্বপূর্ণ প্রশ্নে আসি, তুমি নিজে এগুলো বানাবে কীভাবে?</p></div>
 <p>এই অধ্যায়টা তোমার নিজের কাজের জগৎ নিয়ে: রোবট, ড্রোন, embedded, হার্ডওয়্যার নিরাপত্তা। এখানে AI চ্যাটবট নয় — এখানে AI <strong>শরীর পাচ্ছে</strong>। একে বলে <strong>Physical AI</strong>।</p>
-<figure><img src="assets/simulation.webp" alt="সিমুলেশনের সবুজ গ্রিডে হিউম্যানয়েড রোবট, রোবট কুকুর ও ড্রোন প্রশিক্ষণ নিচ্ছে, পেছনে তাদের নকল কপির সারি"><figcaption>সিমুলেশনে প্রশিক্ষণ: একই রোবটের হাজার কপি নকল জগতে একসঙ্গে অনুশীলন করে, তারপর শেখাটা আসল শরীরে যায়। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
+<figure><img src="assets/simulation.webp" alt="সিমুলেশনের সবুজ গ্রিডে হিউম্যানয়েড রোবট, রোবট কুকুর ও ড্রোন প্রশিক্ষণ নিচ্ছে, পেছনে তাদের নকল কপির সারি" width="1280" height="960" loading="lazy" decoding="async"><figcaption>সিমুলেশনে প্রশিক্ষণ: একই রোবটের হাজার কপি নকল জগতে একসঙ্গে অনুশীলন করে, তারপর শেখাটা আসল শরীরে যায়। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
 <h3>সিমুলেশন — নকল জগতে হাজার বার ভাঙা</h3>
 <p>আসল রোবটকে হাঁটতে শেখাতে গেলে সে পড়বে, ভাঙবে, ব্যাটারি শেষ হবে — একদিনে হয়তো শতবার চেষ্টা। সিমুলেশনে একই রোবটের <strong>হাজার হাজার কপি একসঙ্গে</strong> GPU-তে দৌড়ায়, প্রতিটা আলাদা পরিস্থিতিতে। এক রাতে বছরের সমান অভিজ্ঞতা।</p>
 <div class="flow">
@@ -1132,7 +1282,7 @@ optimizer = torch.optim.AdamW(model.parameters(), lr=1e-4)
 <section class="ch" id="ch19">
 <div class="chnum">CHAPTER 19</div><h2>তুমি নিজে বানাবে কীভাবে, Nabin</h2>
 <div class="story" data-story="ch19"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: ব্যক্তিগত · শুধু তোমার জন্য</span><button type="button" class="play-btn" data-play="ch19" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় উনিশ। তুমি নিজে বানাবে কীভাবে, নাবিন। এই অধ্যায়টা বইয়ের সবচেয়ে ব্যক্তিগত অধ্যায়, কারণ এটা শুধু তোমার জন্য লেখা। তুমি ইতিমধ্যে ই এস পি থার্টি টু, ড্রোন আর এমবেডেড নিয়ে কাজ করো। জানো, এ আই শেখার জন্য এটা কত বড় ভিত্তি? কারণ এ আই শেষ পর্যন্ত হার্ডওয়্যারেই চলে, সেন্সরে, মোটরে, বোর্ডে। সফটওয়্যার শুধু জানা মানুষ অনেক আছে। কিন্তু যন্ত্রের শরীরে বুদ্ধি বসাতে পারা মানুষ কম। তুমি সেই কমের দলে যাওয়ার পথেই আছ।</p><p>পথটা ধাপে ধাপে সাজিয়ে দিই। প্রথমে পাইথনটা শক্ত করো, এটা তোমার প্রধান হাতিয়ার হবে। তারপর মেশিন লার্নিংয়ের ধারণাগুলো পরিষ্কার করো, তারপর নিজের হাতে একটা নিউরাল নেট লেখো, ফ্রেমওয়ার্ক ছাড়াই, যাতে ভেতরের হিসাবটা চোখে দেখতে পারো। কারপ্যাথির জিরো টু হিরো সিরিজ তোমার জন্য সেরা পথ, তিনি শেখান একদম শূন্য থেকে। তারপর নিজের কম্পিউটারে ছোট মডেল চালাও, ইন্টারনেট ছাড়াই নিজের চ্যাটবট বানাও। তারপর তোমার মাঠে এ আই বসাও, ই এস পি থার্টি টুতে টাইনিএমএল, আর ড্রোনের ক্ষেত্রে আগে সিমুলেশনে ভাঙো, তারপর আসলটা আকাশে ওড়াও।</p><p>মনে রেখো, ড্রোন, এমবেডেড, এ আই আর নিরাপত্তা, এই চারটে একসঙ্গে ধরতে পারলে সেটাই হবে তোমার আলাদা জায়গা, যেখানে প্রতিযোগী কম, মূল্য বেশি। তাড়াহুড়ো কোরো না, কিন্তু থেমোও না। প্রতিদিন একটু করে এগোনোই এই যাত্রার আসল গোপন রহস্য। পরের অধ্যায়ে পুরো যাত্রাটা এক নজরে দেখে নিই, সঙ্গে তোমার পরের নব্বই দিনের পরিকল্পনা।</p></div>
-<figure><img src="assets/roadmap.webp" alt="রাতের ওয়ার্কবেঞ্চে ড্রোন, মাইক্রোকন্ট্রোলার বোর্ড আর ল্যাপটপে নিউরাল নেটওয়ার্ক, জানালা দিয়ে আলোর পথ দিগন্তের দিকে গেছে"><figcaption>তোমার যাত্রার ছবি: ওয়ার্কবেঞ্চের ড্রোন আর বোর্ড থেকে শুরু করে আলোর পথটা যাচ্ছে বড় জগতের দিকে — হার্ডওয়্যার হাতে থাকাটাই তোমার বাড়তি শক্তি। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
+<figure><img src="assets/roadmap.webp" alt="রাতের ওয়ার্কবেঞ্চে ড্রোন, মাইক্রোকন্ট্রোলার বোর্ড আর ল্যাপটপে নিউরাল নেটওয়ার্ক, জানালা দিয়ে আলোর পথ দিগন্তের দিকে গেছে" width="1280" height="720" loading="lazy" decoding="async"><figcaption>তোমার যাত্রার ছবি: ওয়ার্কবেঞ্চের ড্রোন আর বোর্ড থেকে শুরু করে আলোর পথটা যাচ্ছে বড় জগতের দিকে — হার্ডওয়্যার হাতে থাকাটাই তোমার বাড়তি শক্তি। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
 <p>তুমি ইতিমধ্যে ESP32, ড্রোন আর embedded নিয়ে কাজ করো — AI শেখার জন্য এটা দারুণ ভিত্তি, কারণ AI শেষ পর্যন্ত হার্ডওয়্যারেই চলে। তোমার PC (Ryzen 5 3600X, 16GB RAM, GTX 1650 SUPER 4GB) দিয়ে ফ্রন্টিয়ার মডেল প্রশিক্ষণ হবে না, কিন্তু শেখা আর ছোট মডেল চালানো-বানানো পুরোপুরি সম্ভব। পথটা ধাপে ধাপে:</p>
 <h3>ধাপ ১ — Python শক্ত করো (২–৪ সপ্তাহ)</h3>
 <ul><li>Python-এর ভিত্তি + NumPy (সংখ্যার টেবিল নিয়ে খেলা) + matplotlib (গ্রাফ)।</li>
@@ -1695,7 +1845,7 @@ tools = {
 <section class="ch" id="ch26">
 <div class="chnum">CHAPTER 26</div><h2>Multimodal — AI যখন চোখ, কান আর হাত পেল: ছবি, ভিডিও, অডিওর গভীর গল্প</h2>
 <div class="story" data-story="ch26"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: বিস্ময় · যন্ত্রের চোখ খুলল</span><button type="button" class="play-btn" data-play="ch26" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় ছাব্বিশ। মাল্টিমোডাল, এ আই যখন চোখ, কান আর হাত পেল। নাবিন, একটা দৃশ্য কল্পনা করো। তুমি শুধু এক লাইন লিখলে, মিরপুরের বৃষ্টিভেজা রাস্তায় একটা ড্রোন উড়ছে, সন্ধ্যার আলোয়। আর কয়েক সেকেন্ডে পর্দায় ফুটে উঠল ঠিক সেই ছবি, যেটা পৃথিবীতে কেউ কখনো তোলেনি। আরেক লাইনে সেই ছবি নড়তে শুরু করল, ভিডিও হয়ে গেল। আরেক নির্দেশে পেছনে বাজতে লাগল গান, যেটা কোনো মানুষ বাজায়নি। এটা জাদু না, নাবিন, এটা গণিতের সবচেয়ে সুন্দর কৌশলগুলোর একটা।</p><p>গোপন রহস্যটার নাম ডিফিউশন। মডেলকে শেখানো হয়, একটা পরিষ্কার ছবিতে ধাপে ধাপে নয়েজ, মানে ঝিরঝিরে দানা ছড়িয়ে দিলে ছবিটা কীভাবে হারিয়ে যায়। তারপর উল্টোটা শেখে সে, ঝিরঝিরে দানা থেকে ধাপে ধাপে ছবিটা ফিরিয়ে আনা। অনেকটা কুয়াশা সরিয়ে সরিয়ে পাহাড় দেখার মতো। আর তোমার লেখা নির্দেশটা প্রতিটা ধাপে তাকে বলে দেয়, কুয়াশার আড়ালে কোন ছবিটা লুকিয়ে আছে। তাই শূন্য নয়েজ থেকেই জন্ম নেয় নতুন ছবি। ভিডিওতে যোগ হয় সময়, এক ফ্রেম থেকে আরেক ফ্রেমে জিনিসটা যেন হঠাৎ বদলে না যায়। অডিওতে শব্দ ভাঙা হয় ছোট ছোট টোকেনে, তারপর মডেল সেগুলো সাজিয়ে বানায় কণ্ঠ আর গান।</p><p>কিন্তু ক্ষমতার সঙ্গে এসেছে বিপদও। দুই হাজার চব্বিশ সালে হংকংয়ে এক কর্মী ভিডিও কলে নিজের বস আর সহকর্মীদের মুখ দেখে বিশ্বাস করে পাঠিয়ে দিয়েছিলেন প্রায় আড়াই কোটি ডলার। পরে জানা গেল, কলের প্রতিটা মুখই ছিল ডিপফেক, একমাত্র আসল মানুষ ছিলেন তিনি নিজে। তাই এই অধ্যায়ে শুধু জাদু শিখবে না, শিখবে জাদুর পেছনের যন্ত্রটা, যাতে তুমি বানাতেও পারো, ধরতেও পারো। চলো, যন্ত্রের চোখের ভেতরে ঢুকি।</p></div>
-<figure><img src="assets/multimodal.webp" alt="সবুজ-সায়ান হলোগ্রাফিক AI মস্তিষ্ক, চারপাশে চোখ, কান, ফিল্মের ফ্রেম, মাইক্রোফোন, ক্যামেরা আর ড্রোন"><figcaption>একই মস্তিষ্ক, অনেক ইন্দ্রিয়: ছবি, ভিডিও, শব্দ আর লেখা — সব একই embedding-এর জগতে মিলে যায়। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
+<figure><img src="assets/multimodal.webp" alt="সবুজ-সায়ান হলোগ্রাফিক AI মস্তিষ্ক, চারপাশে চোখ, কান, ফিল্মের ফ্রেম, মাইক্রোফোন, ক্যামেরা আর ড্রোন" width="960" height="1200" loading="lazy" decoding="async" class="portrait"><figcaption>একই মস্তিষ্ক, অনেক ইন্দ্রিয়: ছবি, ভিডিও, শব্দ আর লেখা — সব একই embedding-এর জগতে মিলে যায়। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
 <p><strong>Multimodal</strong> মানে একাধিক ধরনের ডেটা — লেখা, ছবি, অডিও, ভিডিও — একই মডেলে বোঝা ও বানানো। মানুষের বুদ্ধি যেমন চোখ-কান-মুখ একসঙ্গে কাজ করে, AI-ও তেমনি শুধু লেখার বন্দি থেকে বেরিয়ে এসেছে। এই অধ্যায়ে তিনটা প্রশ্নের উত্তর পাবে: ছবি বানায় কীভাবে, ভিডিও বানায় কীভাবে, আর শব্দ-কণ্ঠ-গান বানায় কীভাবে — তারপর বিপদ আর তোমার নিজের হাতে বানানোর পথ।</p>
 
 <h3>১. সবকিছুর চাবি: একই মানচিত্রে সব ইন্দ্রিয় (CLIP)</h3>
@@ -1741,7 +1891,7 @@ tools = {
 <section class="ch" id="ch27">
 <div class="chnum">CHAPTER 27</div><h2>Prompt Engineering — একই AI, দশ গুণ ভালো ফল: নির্দেশ দেওয়ার শিল্প ও বিজ্ঞান</h2>
 <div class="story" data-story="ch27"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: কৌশল · সেনাপতির নির্দেশ</span><button type="button" class="play-btn" data-play="ch27" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় সাতাশ। প্রম্পট ইঞ্জিনিয়ারিং, একই এ আই থেকে দশ গুণ ভালো ফল বের করার শিল্প। নাবিন, দুজন মানুষ একই মডেলের সামনে বসল। একজন লিখল, ড্রোন নিয়ে কিছু লেখো। পেল মাঝারি একটা রচনা। আরেকজন লিখল, তুমি একজন ড্রোন ইঞ্জিনিয়ার। আমার এস পাঁচশ ফ্রেমের জন্য মোটর বাছাইয়ের হিসাবটা ধাপে ধাপে দেখাও, ওজন আর থ্রাস্টের অনুপাতসহ, শেষে একটা টেবিলে সারসংক্ষেপ দাও, আর যেখানে তথ্য অনিশ্চিত সেখানে স্পষ্ট করে বলো। সে পেল প্রায় ইঞ্জিনিয়ারিং নোটের মতো উত্তর। মডেল একই, নাবিন। বদলেছে শুধু নির্দেশ। এই বদলটাই প্রম্পট ইঞ্জিনিয়ারিং।</p><p>এর পেছনের সত্যটা বুঝলে তুমি আর কখনো মডেলকে দোষ দেবে না, নিজের নির্দেশকে প্রশ্ন করবে। মডেল তোমার মন পড়ে না। সে পড়ে তোমার লেখা, আর সেই লেখার পরের সবচেয়ে সম্ভাব্য উত্তরটা সাজায়। অস্পষ্ট নির্দেশ মানে অস্পষ্ট সম্ভাবনার জগৎ, সেখান থেকে মাঝারি উত্তরই আসে। স্পষ্ট নির্দেশ মানে তুমি সম্ভাবনার জগৎটাকে সরু করে সেরা উত্তরের দিকে ঠেলে দিলে। অনেকটা ড্রোনের ফ্লাইট কন্ট্রোলারের মতো, সেন্সর আর লক্ষ্য যত পরিষ্কার, উড়ান তত স্থির।</p><p>এই অধ্যায়ে শিখবে ভালো নির্দেশের গঠন, উদাহরণ দিয়ে শেখানো, ধাপে ধাপে ভাবানো, নিজের উত্তর নিজে যাচাই করানো, আর সেই সব ফাঁদ যেখানে ভালো মানুষও ধরা খেয়েছে, আদালতে ভুয়া তথ্য জমা দিয়ে। শেষে পাবে তোমার নিজের কাজের জন্য তৈরি টেমপ্লেট, কোডের জন্য, পড়ার জন্য, ডিবাগের জন্য। মনে রাখো নাবিন, ভবিষ্যতে এ আই চালানো হবে সবার কাজ, কিন্তু এ আইকে দিয়ে সেরা কাজ করানো হবে দক্ষ মানুষের পরিচয়।</p></div>
-<figure><img src="assets/prompt.webp" alt="একজন ইঞ্জিনিয়ার ডেস্কে বসে হলোগ্রাফিক AI মস্তিষ্ককে আলোর রেখা দিয়ে নির্দেশ দিচ্ছেন, পাশে ড্রোনের নকশা"><figcaption>Prompt মানে জাদুর মন্ত্র নয় — পরিষ্কার লক্ষ্য, প্রসঙ্গ আর সীমা দিয়ে মডেলকে সঠিক পথে চালানো। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
+<figure><img src="assets/prompt.webp" alt="একজন ইঞ্জিনিয়ার ডেস্কে বসে হলোগ্রাফিক AI মস্তিষ্ককে আলোর রেখা দিয়ে নির্দেশ দিচ্ছেন, পাশে ড্রোনের নকশা" width="960" height="1200" loading="lazy" decoding="async" class="portrait"><figcaption>Prompt মানে জাদুর মন্ত্র নয় — পরিষ্কার লক্ষ্য, প্রসঙ্গ আর সীমা দিয়ে মডেলকে সঠিক পথে চালানো। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
 <p>আগের অধ্যায়ে AI চোখ-কান পেল; এই অধ্যায়ে তুমি শিখবে তাকে <strong>চালাতে</strong>। Prompt engineering মানে মডেলকে এমনভাবে নির্দেশ দেওয়া, যাতে সে তার সেরা ক্ষমতাটা তোমার কাজে লাগায়। এটা মুখস্থ মন্ত্রের খেলা নয় — এটা যোগাযোগের ইঞ্জিনিয়ারিং: লক্ষ্য, প্রসঙ্গ, সীমা আর যাচাই।</p>
 
 <h3>১. মাথার ভেতরের মডেলটা আগে ঠিক করো</h3>
@@ -1799,7 +1949,7 @@ tools = {
 <section class="ch" id="ch28">
 <div class="chnum">CHAPTER 28</div><h2>সত্যি ঘটনা ও কেস স্টাডি — যে গল্পগুলো সিনেমাকেও হার মানায়</h2>
 <div class="story" data-story="ch28"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: রোমাঞ্চ · সত্যি ঘটনার রাত</span><button type="button" class="play-btn" data-play="ch28" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় আটাশ। সত্যি ঘটনা আর কেস স্টাডি। নাবিন, আজ রাতে কোনো তত্ত্ব নয়, আজ শুধু সত্যি গল্প। দুই হাজার ষোল সালের মার্চ। মাইক্রোসফট একটা চ্যাটবট ছাড়ল, নাম টেই। কথা ছিল, মানুষের সঙ্গে কথা বলে বলে সে শিখবে। ষোল ঘণ্টা। মাত্র ষোল ঘণ্টার মধ্যে ইন্টারনেটের একদল মানুষ তাকে শিখিয়ে ফেলল ঘৃণা আর বর্ণবাদ, আর মাইক্রোসফটকে নিজের তৈরি বট নিজেই বন্ধ করে দিতে হলো। শিক্ষাটা ছিল নিষ্ঠুর, যাকে শেখাবে, সে তেমনই শিখবে। ডেটাই চরিত্র।</p><p>তার ঠিক আগের সপ্তাহে আরেক মঞ্চে ঘটছিল উল্টো বিস্ময়। সিউলে আলফাগো খেলছিল কিংবদন্তি লি সেডলের বিরুদ্ধে। দ্বিতীয় গেমের সাঁইত্রিশ নম্বর চাল। এমন এক চাল, যেটা কোনো মানুষ খেলত না, ধারাভাষ্যকাররা প্রথমে ভাবলেন ভুল। তারপর ধীরে ধীরে বোঝা গেল, ওটা ভুল নয়, ওটা এমন এক সৌন্দর্য, যেটা হাজার বছরের গো খেলার ইতিহাসে কেউ দেখেনি। যন্ত্র শুধু জেতেনি সেদিন, যন্ত্র মানুষকে নতুন করে ভাবতে শিখিয়েছিল।</p><p>আর দুই হাজার চব্বিশে হংকংয়ের সেই ভিডিও কল, যেখানে সব মুখ ছিল নকল, আর আড়াই কোটি ডলার উধাও। একই প্রযুক্তি, তিনটা মুখ, বিস্ময়, লজ্জা আর বিপদ। এই অধ্যায়ে এমন আরও ঘটনা সাজানো আছে, আর আছে সেই মানুষগুলোর জীবনের গল্প, যারা হাল ছাড়েননি বলেই আজ তুমি এই বই পড়ছ। প্রতিটা ঘটনার শেষে একটা করে শিক্ষা, যাতে গল্প শুধু রোমাঞ্চ না হয়, তোমার নিজের পথের মানচিত্রও হয়।</p></div>
-<figure><img src="assets/incidents.webp" alt="গো বোর্ডে জ্বলন্ত পাথর, পড়ে যাওয়া দাবার রাজা, ফাটা চ্যাটবাবল, গ্লিচ করা ভিডিও কল আর প্রোটিনের গঠন"><figcaption>বিস্ময়, লজ্জা আর বিপদ — সত্যি ঘটনাগুলো এক ফ্রেমে। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
+<figure><img src="assets/incidents.webp" alt="গো বোর্ডে জ্বলন্ত পাথর, পড়ে যাওয়া দাবার রাজা, ফাটা চ্যাটবাবল, গ্লিচ করা ভিডিও কল আর প্রোটিনের গঠন" width="960" height="1200" loading="lazy" decoding="async" class="portrait"><figcaption>বিস্ময়, লজ্জা আর বিপদ — সত্যি ঘটনাগুলো এক ফ্রেমে। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
 <p>তত্ত্ব তুমি অনেক পড়লে। এবার দেখো বাস্তবে কী ঘটেছে — জয়, লজ্জা, বিপদ আর বিস্ময়। প্রতিটা ঘটনা সত্যি, প্রতিটার পেছনে একটা শিক্ষা, যেটা তোমার নিজের কাজে লাগবে।</p>
 
 <h3>১. বিস্ময়ের ঘটনা — যন্ত্র যখন মানুষকে অবাক করল</h3>
@@ -1841,7 +1991,7 @@ tools = {
 <section class="ch" id="ch29">
 <div class="chnum">CHAPTER 29</div><h2>Marvel, Doraemon আর বাস্তব AI — Gen Z-র চোখে ভবিষ্যৎ: গ্যাজেট, টাইম মেশিন আর সুপারইন্টেলিজেন্স</h2>
 <div class="story" data-story="ch29"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: রোমাঞ্চ · সিনেমা থেকে বাস্তব</span><button type="button" class="play-btn" data-play="ch29" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় ঊনত্রিশ। মার্ভেল, ডোরেমন আর বাস্তব এ আই। নাবিন, চোখ বন্ধ করে একটা দৃশ্য দেখো। টনি স্টার্ক তার ওয়ার্কশপে দাঁড়িয়ে শুধু বলল, জার্ভিস, স্যুটটা তৈরি করো। আর পুরো ঘর জেগে উঠল, হলোগ্রাম, রোবটিক হাত, হিসাব, সব একসঙ্গে। ছোটবেলায় আমরা ভাবতাম, এটা শুধু সিনেমা। আজ তুমি ফোনে কথা বলো, এ আই শোনে, বোঝে, উত্তর দেয়, কোড লেখে, ছবি আঁকে। জার্ভিসের অর্ধেকটা ইতিমধ্যে তোমার পকেটে, নাবিন। বাকি অর্ধেকটা আসছে রোবটের শরীর নিয়ে।</p><p>আর ডোরেমন? সে এসেছে বাইশ শতক থেকে, দুই হাজার একশ বারো সাল থেকে পাঠানো একটা রোবট বিড়াল, যার পকেটে ভবিষ্যতের সব গ্যাজেট। যেকোনো জায়গার দরজা, মাথায় লাগালেই ওড়া যায় এমন কপ্টার, খেলেই সব ভাষা বোঝা যায় এমন অনুবাদ কনজ্যাক, আর টাইম মেশিন। প্রশ্ন হলো, এগুলোর কোনটা সত্যিই সম্ভব, কোনটা পদার্থবিদ্যার দেয়ালে আটকে যাবে, আর কোনটা এ আই দিয়ে প্রায় হয়েই গেছে? এই অধ্যায়ে আমরা প্রতিটা গ্যাজেটকে বিজ্ঞানের টেবিলে রেখে যাচাই করব, মজা করে, কিন্তু সত্যি করে।</p><p>আর শেষ প্রশ্নটা সবচেয়ে বড়। এ আই যদি একদিন সুপারইন্টেলিজেন্স হয়ে যায়, আমাদের চেয়েও বুদ্ধিমান, তখন সে কি রিসোর্সের খোঁজে পৃথিবী ছেড়ে মহাকাশে চলে যাবে? নাকি আমাদের সঙ্গেই থাকবে? এটা শুধু সিনেমার প্রশ্ন না, নাবিন, এটা বিজ্ঞানীদের রাতের ঘুম কেড়ে নেওয়া প্রশ্ন। চলো, সিনেমা থেকে শুরু করে তারার দিকে যাই।</p></div>
-<figure><img src="assets/marvel-doraemon.webp" alt="হাই-টেক স্যুট পরা তরুণ ইঞ্জিনিয়ার, হলোগ্রাফিক AI সহকারী, পকেটওয়ালা ছোট নীল রোবট সঙ্গী, আলোর দরজা আর প্রপেলার টুপি"><figcaption>সিনেমার AI আর রোবট বন্ধুর স্বপ্ন — বাস্তবের সঙ্গে মিলিয়ে দেখার অধ্যায়। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
+<figure><img src="assets/marvel-doraemon.webp" alt="হাই-টেক স্যুট পরা তরুণ ইঞ্জিনিয়ার, হলোগ্রাফিক AI সহকারী, পকেটওয়ালা ছোট নীল রোবট সঙ্গী, আলোর দরজা আর প্রপেলার টুপি" width="960" height="1200" loading="lazy" decoding="async" class="portrait"><figcaption>সিনেমার AI আর রোবট বন্ধুর স্বপ্ন — বাস্তবের সঙ্গে মিলিয়ে দেখার অধ্যায়। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
 <p>তোমরা যারা Marvel আর Doraemon দেখে বড় হয়েছ, তোমাদের মাথায় AI-র ছবিটা আগে থেকেই আছে — JARVIS, Ultron, Vision, আর পকেটভরা গ্যাজেটওয়ালা নীল রোবট বিড়াল। এই অধ্যায়ে সেই কল্পনাগুলোকে বাস্তব প্রযুক্তির পাশে রেখে মাপব: কোনটা হয়ে গেছে, কোনটা আসছে, কোনটা পদার্থবিদ্যাই আটকে দেবে।</p>
 
 <h3>১. Marvel-এর AI গুলো বনাম বাস্তব</h3>
@@ -1892,7 +2042,7 @@ tools = {
 <section class="ch" id="ch30">
 <div class="chnum">CHAPTER 30</div><h2>কোম্পানিগুলোর যাত্রা — ChatGPT, Claude, Grok, Meta আর Muse: কারা, কীভাবে শুরু করল</h2>
 <div class="story" data-story="ch30"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: প্রতিযোগিতা · পাঁচটা পতাকা</span><button type="button" class="play-btn" data-play="ch30" aria-label="এই অধ্যায়ের গল্প শোনো">▶ শোনো</button></div><p>অধ্যায় ত্রিশ। কোম্পানিগুলোর যাত্রা। নাবিন, আজকের এ আই দুনিয়াটা যেন পাঁচটা পতাকার যুদ্ধক্ষেত্র। একদিকে ওপেন এ আই, যাদের চ্যাটজিপিটি দুই হাজার বাইশ সালের নভেম্বরে এক রাতে পৃথিবী বদলে দিল। আরেকদিকে অ্যানথ্রপিক, যারা বলল, শক্তির আগে নিরাপত্তা, আর বানাল ক্লড। তৃতীয় দিকে এলন মাস্কের এক্স এ আই আর তার গ্রক, যার জন্মই প্রতিদ্বন্দ্বিতা থেকে। চতুর্থ দিকে মেটা, যারা লামা মডেল সবার হাতে খুলে দিয়ে পুরো খেলার নিয়ম বদলে দিল। আর গুগল ডিপমাইন্ড, যারা আলফাগো আর আলফাফোল্ড দিয়ে বিজ্ঞানের ইতিহাস লিখেছে।</p><p>মজার ব্যাপারটা জানো? এদের অনেকের জন্ম একই জায়গা থেকে, আবার ভাঙনও সেখান থেকেই। অ্যানথ্রপিকের প্রতিষ্ঠাতারা ওপেন এ আই ছেড়ে বেরিয়ে এসেছিলেন নিরাপত্তার প্রশ্নে। মাস্ক ওপেন এ আইয়ের সহপ্রতিষ্ঠাতা ছিলেন, পরে নিজেই প্রতিদ্বন্দ্বী কোম্পানি খুললেন। ইতিহাসে যেমন রাজ্য ভাঙে আর নতুন রাজ্য গড়ে, এ আই দুনিয়াতেও ঠিক তাই হয়েছে, শুধু অস্ত্রটা এখানে জিপিইউ আর ডেটা।</p><p>আর এই যাত্রার শেষ ধাপে আছে ব্যক্তিগত এ আইয়ের স্বপ্ন, যেখানে মেটার মিউজের মতো সহকারী শুধু প্রশ্নের উত্তর দেয় না, তোমাকে চেনে, তোমার কাজে পাশে থাকে, অনেকটা জার্ভিসের মতো। এই অধ্যায়ে প্রতিটা কোম্পানির জন্মকথা, মোড় ঘোরানো মুহূর্ত আর চরিত্রটা সাজিয়ে দিলাম, যাতে খবর পড়লে তুমি শুধু শিরোনাম না, পেছনের গল্পটাও বুঝতে পারো।</p></div>
-<figure><img src="assets/companies.webp" alt="রাতের শহরে পাঁচটা হলোগ্রাফিক AI টাওয়ার, প্রতিটার ওপরে আলাদা প্রতীক — চ্যাট, ঢাল, তারা, অসীম চিহ্ন আর ছায়াপথ"><figcaption>পাঁচটা পতাকা, একই আকাশ: প্রতিটা কোম্পানির চরিত্র আলাদা, লক্ষ্য প্রায় এক। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
+<figure><img src="assets/companies.webp" alt="রাতের শহরে পাঁচটা হলোগ্রাফিক AI টাওয়ার, প্রতিটার ওপরে আলাদা প্রতীক — চ্যাট, ঢাল, তারা, অসীম চিহ্ন আর ছায়াপথ" width="960" height="1200" loading="lazy" decoding="async" class="portrait"><figcaption>পাঁচটা পতাকা, একই আকাশ: প্রতিটা কোম্পানির চরিত্র আলাদা, লক্ষ্য প্রায় এক। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
 <p>মডেলের নাম তুমি প্রতিদিন শোনো — ChatGPT, Claude, Grok, Gemini, Llama। কিন্তু প্রতিটার পেছনে একটা করে জন্মকথা, ভাঙন আর বাজি আছে। এই অধ্যায়ে সেই গল্পগুলো।</p>
 
 <h3>১. OpenAI — অলাভজনক স্বপ্ন থেকে ChatGPT-র বিস্ফোরণ</h3>
@@ -2035,7 +2185,7 @@ print(r.json()["response"])   <span class="cm"># ইন্টারনেট ছ
 <div class="chnum">PRACTICAL LAB</div><h2>হাতে-কলমে: ESP32 আর ড্রোনে AI বসাও</h2>
 <div class="story" data-story="practical"><div class="st-head"><span class="st-t">গল্পে শোনো</span><span class="st-mood">মুড: মাঠে নামা · নিজের যন্ত্রে</span><button type="button" class="play-btn" data-play="practical" aria-label="Practical অংশের গল্প শোনো">▶ শোনো</button></div><p>হাতে কলমে পর্ব। বই পড়া শেষ, কোড ল্যাবও হলো, এবার তোমার নিজের মাঠে নামার পালা, নাবিন। এখানে দুটো পথ সাজানো আছে, দুটোই তোমার হাতে বানানো ভবিষ্যতের দিকে যায়। প্রথম পথে ই এস পি থার্টি টু এস থ্রি বোর্ডে টাইনিএমএল বসাবে। নিজের শব্দ বা ছবির ডেটা জোগাড় করবে, মডেল শেখাবে, ছোট করে বোর্ডে চালাবে, তারপর সেই সিদ্ধান্ত দিয়ে এল ই ডি, মোটর বা রিলে চালাবে। ভাবো তো, তোমার গলা শুনে তোমার বানানো যন্ত্র সাড়া দিচ্ছে, কোনো ইন্টারনেট ছাড়াই। সেই আনন্দটা কেনা যায় না।</p><p>দ্বিতীয় পথে ড্রোনে এ আই বসাবে, কিন্তু নিয়ম একটাই, আগে সিমুলেশনে হাজার বার ভাঙবে, তারপর আকাশে উড়বে। ক্যামেরা হবে তার চোখ, কম্প্যানিয়ন কম্পিউটার হবে তার মস্তিষ্ক, আর নিরাপত্তা থাকবে সবার আগে, সবসময়। মনে রেখো, ড্রোনে এ আই মানে শুধু মডেল নয়। পাওয়ার, ওজন, তাপ আর ব্যর্থতার পরিকল্পনা, সব একসঙ্গে সামলাতে হয়। আকাশে ব্যর্থতার মানে শুধু এরর মেসেজ না, মানে ভাঙা ড্রোন, হয়তো আহত মানুষ। যে ইঞ্জিনিয়ার এগুলো সামলাতে পারে, সেই আসল ফিজিক্যাল এ আই বানায়।</p><p>তুমি সেই পথেই হাঁটছ, নাবিন। ধীরে, সাবধানে, কিন্তু নিজের হাতে। এবার বইয়ের শেষ অংশে যাই, শব্দকোষ আর সোর্স, যেখানে ফিরে আসবে বারবার।</p></div>
 <p>বই পড়া শেষ, কোড ল্যাবও হলো — এবার তোমার নিজের মাঠে নামো। দুটো practical পথ সাজিয়ে দিলাম: <strong>ESP32-তে TinyML</strong> আর <strong>ড্রোনে AI</strong>। দুটোতেই নিয়ম একটাই — আগে ছোট করে প্রমাণ করো, তারপর বড় করো; ড্রোনের ক্ষেত্রে আগে সিমুলেশন, তারপর আকাশ।</p>
-<figure><img src="assets/esp32-drone.webp" alt="ওয়ার্কবেঞ্চে ESP32 বোর্ড থেকে নিউরাল নেটওয়ার্কের হলোগ্রাম উঠছে, পাশে ক্যামেরা মডিউল ও সবুজ স্ক্যান করা ড্রোন"><figcaption>তোমার ওয়ার্কবেঞ্চ: ESP32-র চিপে TinyML, ড্রোনের ক্যামেরায় vision — ছোট যন্ত্রে বড় বুদ্ধি। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
+<figure><img src="assets/esp32-drone.webp" alt="ওয়ার্কবেঞ্চে ESP32 বোর্ড থেকে নিউরাল নেটওয়ার্কের হলোগ্রাম উঠছে, পাশে ক্যামেরা মডিউল ও সবুজ স্ক্যান করা ড্রোন" width="1280" height="720" loading="lazy" decoding="async"><figcaption>তোমার ওয়ার্কবেঞ্চ: ESP32-র চিপে TinyML, ড্রোনের ক্যামেরায় vision — ছোট যন্ত্রে বড় বুদ্ধি। (AI দিয়ে আঁকা চিত্র)</figcaption></figure>
 <h3>পথ ১ — ESP32-S3-তে TinyML (শব্দ / অঙ্গভঙ্গি / ছবি চেনা)</h3>
 <div class="flow"><div class="box"><b>ডেটা</b>নিজের শব্দ/ছবি সংগ্রহ</div><span class="arr">→</span><div class="box"><b>প্রশিক্ষণ</b>Edge Impulse / TFLite</div><span class="arr">→</span><div class="box"><b>Quantize</b>INT8, ছোট মডেল</div><span class="arr">→</span><div class="box"><b>বোর্ডে চালাও</b>ESP32-S3 inference</div><span class="arr">→</span><div class="box"><b>কাজে লাগাও</b>LED, মোটর, রিলে</div></div>
 <table><tr><th style="width:26%">ধাপ</th><th>কী করবে</th><th style="width:30%">খেয়াল রাখবে</th></tr>
@@ -2165,6 +2315,7 @@ print(r.json()["response"])   <span class="cm"># ইন্টারনেট ছ
 <aside id="tocDrawer" aria-label="সূচিপত্র" aria-hidden="true">
 <div class="toc-drawer-head"><div><div class="chnum">সূচিপত্র</div><h2>কোন অধ্যায়ে যাবে?</h2><p>অধ্যায়ে চাপ দিলেই সেখানে চলে যাবে।</p></div><button type="button" class="toc-min" id="tocMin" aria-label="সূচিপত্র ছোট করো">— ছোট করো</button></div>
 <div class="booksearch"><label for="drawerSearch">🔎 বইয়ে খুঁজুন</label><input id="drawerSearch" type="search" placeholder="শব্দ লিখুন…" autocomplete="off"><div class="search-results" id="drawerResults" aria-live="polite"></div></div>
+<div class="saved-panel" id="drawerSaved"><h3>🔖 বুকমার্ক ও হাইলাইট</h3><div id="drawerSavedList"></div></div>
 <nav id="tocDrawerList" aria-label="অধ্যায়ের তালিকা"></nav>
 </aside>
 <script>
@@ -2250,7 +2401,9 @@ document.getElementById('prec').addEventListener('change',sizeCalc);sizeCalc();
 <button type="button" id="plFwd" aria-label="১০ সেকেন্ড সামনে">+১০সে</button>
 <button type="button" id="plNext" aria-label="পরের অধ্যায়">পরের ⏭</button>
 <span id="plTime">0:00 / 0:00</span>
-<label>গতি <select id="plSpeed" aria-label="শোনার গতি"><option value="0.85">০.৮৫×</option><option value="1" selected>১×</option><option value="1.15">১.১৫×</option><option value="1.3">১.৩×</option><option value="1.5">১.৫×</option></select></label>
+<label for="plSpeed">গতি <select id="plSpeed" aria-label="শোনার গতি"><option value="0.75">০.৭৫×</option><option value="0.85">০.৮৫×</option><option value="1" selected>১×</option><option value="1.15">১.১৫×</option><option value="1.3">১.৩×</option><option value="1.5">১.৫×</option><option value="1.75">১.৭৫×</option><option value="2">২×</option></select></label>
+<label for="plSleep">🌙 ঘুম <select id="plSleep" aria-label="ঘুমের টাইমার"><option value="0" selected>বন্ধ</option><option value="chapter">অধ্যায় শেষে থামো</option><option value="5">৫ মিনিট</option><option value="10">১০ মিনিট</option><option value="15">১৫ মিনিট</option><option value="30">৩০ মিনিট</option><option value="45">৪৫ মিনিট</option><option value="60">৬০ মিনিট</option></select></label>
+<span id="plSleepLeft" aria-live="polite"></span>
 <button type="button" id="plAuto" aria-pressed="true">পরের অধ্যায় নিজে চলুক</button>
 <button type="button" id="plFollow" aria-pressed="true">📜 গল্পের সঙ্গে স্ক্রল</button>
 </div>
@@ -2271,8 +2424,16 @@ document.getElementById('prec').addEventListener('change',sizeCalc);sizeCalc();
   var audio=document.getElementById('plAudio'),player=document.getElementById('player'),
       title=document.getElementById('plTitle'),toggle=document.getElementById('plToggle'),
       seek=document.getElementById('plSeek'),time=document.getElementById('plTime'),
-      speed=document.getElementById('plSpeed'),autoBtn=document.getElementById('plAuto'),count=document.getElementById('plCount');
-  var cur=-1,auto=true,seeking=false;
+      speed=document.getElementById('plSpeed'),autoBtn=document.getElementById('plAuto'),count=document.getElementById('plCount'),
+      sleepSel=document.getElementById('plSleep'),sleepLeft=document.getElementById('plSleepLeft');
+  var cur=-1,auto=true,seeking=false,sleepRemain=0,sleepChapter=false;
+  var prefs={};
+  try{prefs=JSON.parse(localStorage.getItem('aij-player-v1')||'{}')||{};}catch(e){}
+  if(prefs.speed&&speed.querySelector('option[value="'+prefs.speed+'"]'))speed.value=prefs.speed;
+  if(prefs.auto===false){auto=false;autoBtn.setAttribute('aria-pressed','false');}
+  function savePrefs(){try{localStorage.setItem('aij-player-v1',JSON.stringify({speed:speed.value,auto:auto,follow:follow}));}catch(e){}}
+  function bnNum(n){return String(n).replace(/\d/g,function(d){return '০১২৩৪৫৬৭৮৯'[d];});}
+  function clearSleep(){sleepRemain=0;sleepChapter=false;if(sleepSel)sleepSel.value='0';if(sleepLeft)sleepLeft.textContent='';}
   function fmt(t){if(!isFinite(t))return '0:00';t=Math.max(0,Math.floor(t));return Math.floor(t/60)+':'+('0'+(t%60)).slice(-2);}
   function paint(){
     document.querySelectorAll('[data-play]').forEach(function(btn){
@@ -2319,11 +2480,11 @@ document.getElementById('prec').addEventListener('change',sizeCalc);sizeCalc();
   document.getElementById('plNext').addEventListener('click',function(){playIdx(cur+1,true);});
   document.getElementById('plBack').addEventListener('click',function(){audio.currentTime=Math.max(0,audio.currentTime-10);});
   document.getElementById('plFwd').addEventListener('click',function(){if(audio.duration)audio.currentTime=Math.min(audio.duration,audio.currentTime+10);});
-  document.getElementById('plClose').addEventListener('click',function(){audio.pause();player.classList.remove('on');cur=-1;paint();});
-  autoBtn.addEventListener('click',function(){auto=!auto;autoBtn.setAttribute('aria-pressed',auto?'true':'false');});
+  document.getElementById('plClose').addEventListener('click',function(){audio.pause();clearSleep();player.classList.remove('on');cur=-1;paint();});
+  autoBtn.addEventListener('click',function(){auto=!auto;autoBtn.setAttribute('aria-pressed',auto?'true':'false');savePrefs();paint();});
   // Follow-along: highlight the paragraph being narrated and scroll with the story
-  var follow=true,followBtn=document.getElementById('plFollow'),lastPara=-1,progScroll=0,suspendUntil=0;
-  if(followBtn)followBtn.addEventListener('click',function(){follow=!follow;followBtn.setAttribute('aria-pressed',follow?'true':'false');});
+  var follow=prefs.follow!==false,followBtn=document.getElementById('plFollow'),lastPara=-1,progScroll=0,suspendUntil=0;
+  if(followBtn){followBtn.setAttribute('aria-pressed',follow?'true':'false');followBtn.addEventListener('click',function(){follow=!follow;followBtn.setAttribute('aria-pressed',follow?'true':'false');savePrefs();});}
   window.addEventListener('scroll',function(){if(Date.now()-progScroll>700&&!audio.paused)suspendUntil=Date.now()+10000;},{passive:true});
   function followTick(){
     if(cur<0||audio.paused||!audio.duration)return;
@@ -2339,7 +2500,7 @@ document.getElementById('prec').addEventListener('change',sizeCalc);sizeCalc();
   }
   audio.addEventListener('timeupdate',followTick);
   audio.addEventListener('ended',function(){document.querySelectorAll('.story p.reading').forEach(function(p){p.classList.remove('reading');});lastPara=-1;});
-  speed.addEventListener('change',function(){audio.playbackRate=parseFloat(speed.value);});
+  speed.addEventListener('change',function(){audio.playbackRate=parseFloat(speed.value);savePrefs();});
   audio.addEventListener('timeupdate',function(){
     if(audio.duration){var pct=audio.currentTime/audio.duration*100;
       if(!seeking)seek.value=Math.round(pct*10);
@@ -2348,7 +2509,23 @@ document.getElementById('prec').addEventListener('change',sizeCalc);sizeCalc();
   });
   audio.addEventListener('loadedmetadata',function(){time.textContent='0:00 / '+fmt(audio.duration);});
   audio.addEventListener('play',paint);audio.addEventListener('pause',paint);
-  audio.addEventListener('ended',function(){if(auto&&cur<order.length-1)playIdx(cur+1,true);else paint();});
+  audio.addEventListener('ended',function(){
+    if(sleepChapter){clearSleep();if(sleepLeft)sleepLeft.textContent='🌙 অধ্যায় শেষ — থামল';paint();return;}
+    if(auto&&cur<order.length-1)playIdx(cur+1,true);else paint();
+  });
+  // ঘুমের টাইমার: শুধু বাজতে থাকলেই সময় কমে
+  if(sleepSel)sleepSel.addEventListener('change',function(){
+    if(sleepSel.value==='chapter'){sleepChapter=true;sleepRemain=0;if(sleepLeft)sleepLeft.textContent='🌙 এই অধ্যায় শেষ হলেই থামবে';}
+    else if(sleepSel.value==='0'){clearSleep();}
+    else{sleepChapter=false;sleepRemain=parseInt(sleepSel.value,10)*60;
+      if(sleepLeft)sleepLeft.textContent='🌙 বাকি '+bnNum(Math.ceil(sleepRemain/60))+' মিনিট';}
+  });
+  setInterval(function(){
+    if(sleepRemain<=0||audio.paused)return;
+    sleepRemain--;
+    if(sleepRemain<=0){audio.pause();clearSleep();if(sleepLeft)sleepLeft.textContent='🌙 ঘুমের টাইমার শেষ — থামল';paint();return;}
+    if(sleepLeft)sleepLeft.textContent='🌙 বাকি '+bnNum(Math.floor(sleepRemain/60))+':'+bnNum(('0'+(sleepRemain%60)).slice(-2));
+  },1000);
   seek.addEventListener('input',function(){seeking=true;seek.style.setProperty('--fill',(seek.value/10)+'%');if(audio.duration)time.textContent=fmt(seek.value/1000*audio.duration)+' / '+fmt(audio.duration);});
   seek.addEventListener('change',function(){if(audio.duration)audio.currentTime=seek.value/1000*audio.duration;seeking=false;});
   document.querySelectorAll('.demo input[type=range]').forEach(function(r){
@@ -2367,26 +2544,40 @@ document.getElementById('prec').addEventListener('change',sizeCalc);sizeCalc();
 })();
 </script>
 <script>
-// পড়া-চিহ্ন, অগ্রগতি ও "যেখানে ছিলে" — এই সেশনের ভেতরে (Poster-সহ সব অংশে)
+// পড়া-চিহ্ন, অগ্রগতি ও "যেখানে ছিলে" — এই ব্রাউজারেই সেভ থাকে, reload দিলেও ফেরে
 (function(){
   var secs=Array.prototype.slice.call(document.querySelectorAll('section.ch'));
   var seen={},last=null;
+  try{var saved=JSON.parse(localStorage.getItem('aij-progress-v1')||'null');
+    if(saved){seen=saved.seen||{};last=saved.last||null;}}catch(e){}
+  var valid={};secs.forEach(function(sec){valid[sec.id]=1;});
+  Object.keys(seen).forEach(function(id){if(!valid[id])delete seen[id];});
+  if(last&&!valid[last])last=null;
   var count=document.getElementById('readCount'),resume=document.getElementById('resumeBtn');
   function bn(n){return String(n).replace(/\d/g,function(d){return '০১২৩৪৫৬৭৮৯'[d];});}
+  function save(){try{localStorage.setItem('aij-progress-v1',JSON.stringify({seen:seen,last:last}));}catch(e){}}
   function paint(){
     var done=Object.keys(seen).length;
     if(count)count.textContent='পড়া হয়েছে: '+bn(done)+' / '+bn(secs.length)+' অংশ';
-    if(resume&&last){var sec=document.getElementById(last);var h=sec?sec.querySelector('h2'):null;
-      resume.href='#'+last;resume.textContent='▶ যেখানে ছিলে: '+(h?h.textContent.trim().slice(0,42):last);resume.classList.add('on');}
+    document.querySelectorAll('.toc-item').forEach(function(a){
+      var id=(a.getAttribute('href')||'').slice(1);
+      a.classList.toggle('done',!!seen[id]);
+    });
+    if(resume){
+      if(last){var sec=document.getElementById(last);var h=sec?sec.querySelector('h2'):null;
+        resume.href='#'+last;resume.textContent='▶ যেখানে ছিলে: '+(h?h.textContent.trim().slice(0,42):last);resume.classList.add('on');}
+      else resume.classList.remove('on');
+    }
   }
   paint();
+  var reset=document.getElementById('resetProgress');
+  if(reset)reset.addEventListener('click',function(){seen={};last=null;save();paint();});
   if(!('IntersectionObserver' in window))return;
   var io=new IntersectionObserver(function(es){
     es.forEach(function(en){
       if(en.isIntersecting){
         seen[en.target.id]=1;last=en.target.id;
-        document.querySelectorAll('.toc-item[href="#'+en.target.id+'"]').forEach(function(a){a.classList.add('done');});
-        paint();
+        save();paint();
       }
     });
   },{rootMargin:'-30% 0px -55% 0px'});
@@ -2424,8 +2615,16 @@ document.getElementById('prec').addEventListener('change',sizeCalc);sizeCalc();
           var fab=document.getElementById('tocFab');if(fab)fab.setAttribute('aria-expanded','false');
           var label=document.getElementById('tocFabLabel');if(label)label.textContent='☰ সূচিপত্র';
           var sec=document.getElementById(hit.id);
-          if(sec){sec.scrollIntoView({behavior:'smooth',block:'start'});sec.classList.add('search-flash');
-            setTimeout(function(){sec.classList.remove('search-flash');},2600);}
+          if(sec){
+            var best=null;
+            sec.querySelectorAll('h2,h3,h4,p,li,td,th,figcaption').forEach(function(el){
+              if(el.textContent.toLowerCase().indexOf(q)>=0&&(!best||el.textContent.length<best.textContent.length))best=el;
+            });
+            var target=best||sec;
+            target.scrollIntoView({behavior:'smooth',block:best?'center':'start'});
+            target.classList.add(best?'search-flash-el':'search-flash');
+            setTimeout(function(){target.classList.remove('search-flash-el');target.classList.remove('search-flash');},2600);
+          }
         });
         out.appendChild(b);
       });
@@ -2479,6 +2678,164 @@ document.getElementById('prec').addEventListener('change',sizeCalc);sizeCalc();
     },{rootMargin:'-30% 0px -55% 0px'});
     document.querySelectorAll('section.ch').forEach(function(sec){io.observe(sec);});
   }
+})();
+</script>
+<script>
+// বুকমার্ক + হাইলাইট — এই ব্রাউজারেই সেভ থাকে
+(function(){
+  var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}},
+          set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
+  var bookmarks=LS.get('aij-bookmarks-v1',[]);
+  var highlights=LS.get('aij-highlights-v1',[]);
+  if(!Array.isArray(bookmarks))bookmarks=[];
+  if(!Array.isArray(highlights))highlights=[];
+  function titleOf(id){var sec=document.getElementById(id);var h=sec?sec.querySelector('h2'):null;return h?h.textContent.trim():id;}
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  // প্রতিটা অধ্যায়ে বুকমার্ক বাটন
+  document.querySelectorAll('section.ch').forEach(function(sec){
+    var h=sec.querySelector('h2');if(!h)return;
+    var tools=document.createElement('div');tools.className='ch-tools';
+    var btn=document.createElement('button');btn.type='button';btn.className='bookmark-btn';
+    btn.setAttribute('data-bm',sec.id);
+    tools.appendChild(btn);
+    h.parentNode.insertBefore(tools,h.nextSibling);
+    btn.addEventListener('click',function(){
+      var i=bookmarks.indexOf(sec.id);
+      if(i>=0)bookmarks.splice(i,1);else bookmarks.push(sec.id);
+      LS.set('aij-bookmarks-v1',bookmarks);renderSaved();
+    });
+  });
+  function paintBookmarks(){
+    document.querySelectorAll('.bookmark-btn').forEach(function(b){
+      var on=bookmarks.indexOf(b.getAttribute('data-bm'))>=0;
+      b.classList.toggle('on',on);
+      b.textContent=on?'🔖 বুকমার্ক করা আছে — সরাতে চাপ দাও':'🔖 এই অধ্যায় বুকমার্ক করো';
+      b.setAttribute('aria-pressed',on?'true':'false');
+    });
+  }
+  // সেভ করা হাইলাইট আবার বসানো
+  function wrapText(sec,text,id){
+    var walker=document.createTreeWalker(sec,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
+      if(!n.nodeValue||n.nodeValue.indexOf(text)<0)return NodeFilter.FILTER_REJECT;
+      var p=n.parentNode;
+      if(p&&p.closest&&(p.closest('mark.hl')||p.closest('script')||p.closest('.chapnav')||p.closest('.ch-tools')))
+        return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT;
+    }});
+    var node=walker.nextNode();if(!node)return false;
+    var idx=node.nodeValue.indexOf(text);
+    var mid=node.splitText(idx);mid.splitText(text.length);
+    var mark=document.createElement('mark');mark.className='hl';
+    mark.setAttribute('data-hl',id);mark.title='হাইলাইট সরাতে চাপ দাও';
+    mid.parentNode.replaceChild(mark,mid);mark.appendChild(mid);
+    return true;
+  }
+  highlights.forEach(function(hl){var sec=document.getElementById(hl.ch);if(sec)wrapText(sec,hl.text,hl.id);});
+  // লেখা সিলেক্ট করলেই হাইলাইট বাটন
+  var hlBtn=document.createElement('button');hlBtn.type='button';hlBtn.id='hlBtn';
+  hlBtn.textContent='🖍 হাইলাইট করো';document.body.appendChild(hlBtn);
+  var pending=null;
+  function hideBtn(){hlBtn.classList.remove('on');pending=null;}
+  document.addEventListener('selectionchange',function(){
+    var sel=window.getSelection();
+    if(!sel||sel.isCollapsed||!sel.rangeCount){hideBtn();return;}
+    var text=sel.toString().trim();
+    if(text.length<2||text.length>600){hideBtn();return;}
+    var range=sel.getRangeAt(0);
+    var node=range.commonAncestorContainer;
+    if(node.nodeType===3)node=node.parentNode;
+    var sec=node&&node.closest?node.closest('section.ch'):null;
+    if(!sec){hideBtn();return;}
+    pending={ch:sec.id,text:text,range:range.cloneRange()};
+    var r=range.getBoundingClientRect();
+    hlBtn.classList.add('on');
+    var bw=hlBtn.offsetWidth,bh=hlBtn.offsetHeight;
+    var x=Math.min(Math.max(8,r.left+r.width/2-bw/2),window.innerWidth-bw-8);
+    var y=r.bottom+10;
+    if(y+bh>window.innerHeight-8)y=Math.max(8,r.top-bh-10);
+    hlBtn.style.left=x+'px';hlBtn.style.top=y+'px';
+  });
+  hlBtn.addEventListener('pointerdown',function(e){e.preventDefault();});
+  hlBtn.addEventListener('click',function(){
+    if(!pending)return;
+    var id='hl'+Date.now().toString(36)+Math.floor(Math.random()*999);
+    var sec=document.getElementById(pending.ch);
+    var done=false;
+    try{
+      var mark=document.createElement('mark');mark.className='hl';
+      mark.setAttribute('data-hl',id);mark.title='হাইলাইট সরাতে চাপ দাও';
+      pending.range.surroundContents(mark);done=true;
+    }catch(e){}
+    if(!done&&sec)done=wrapText(sec,pending.text,id);
+    highlights.push({id:id,ch:pending.ch,text:pending.text});
+    LS.set('aij-highlights-v1',highlights);
+    var sel=window.getSelection();if(sel)sel.removeAllRanges();
+    hideBtn();renderSaved();
+  });
+  function removeHighlight(id){
+    highlights=highlights.filter(function(h){return h.id!==id;});
+    LS.set('aij-highlights-v1',highlights);
+    document.querySelectorAll('mark.hl[data-hl="'+id+'"]').forEach(function(m){
+      var parent=m.parentNode;
+      while(m.firstChild)parent.insertBefore(m.firstChild,m);
+      parent.removeChild(m);parent.normalize();
+    });
+    renderSaved();
+  }
+  // সেভ করা তালিকা (সূচিপত্র + ড্রয়ার, দুই জায়গাতেই)
+  function panelHTML(){
+    if(!bookmarks.length&&!highlights.length)
+      return '<p class="saved-empty">এখনো কিছু সেভ হয়নি। যেকোনো অধ্যায়ের বুকমার্ক বাটনে চাপ দাও, অথবা লেখা সিলেক্ট করে হাইলাইট করো।</p>';
+    var html='<div class="saved-list">';
+    bookmarks.forEach(function(id){
+      html+='<div class="saved-item"><button type="button" class="go" data-go="'+esc(id)+'"><b>🔖 বুকমার্ক</b>'+esc(titleOf(id))+'</button><button type="button" class="del" data-del-bm="'+esc(id)+'" aria-label="বুকমার্ক সরাও">✕</button></div>';
+    });
+    highlights.forEach(function(hl){
+      html+='<div class="saved-item"><button type="button" class="go" data-go="'+esc(hl.ch)+'" data-go-hl="'+esc(hl.id)+'"><b>🖍 '+esc(titleOf(hl.ch))+'</b>'+esc(hl.text.slice(0,140))+(hl.text.length>140?'…':'')+'</button><button type="button" class="del" data-del-hl="'+esc(hl.id)+'" aria-label="হাইলাইট সরাও">✕</button></div>';
+    });
+    return html+'</div>';
+  }
+  function renderSaved(){
+    ['savedList','drawerSavedList'].forEach(function(id){
+      var el=document.getElementById(id);if(el)el.innerHTML=panelHTML();
+    });
+    paintBookmarks();
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target;
+    if(!t.closest)return;
+    var m=t.closest('mark.hl');
+    if(m){removeHighlight(m.getAttribute('data-hl'));return;}
+    var delBm=t.closest('[data-del-bm]');
+    if(delBm){bookmarks=bookmarks.filter(function(x){return x!==delBm.getAttribute('data-del-bm');});
+      LS.set('aij-bookmarks-v1',bookmarks);renderSaved();return;}
+    var delHl=t.closest('[data-del-hl]');
+    if(delHl){removeHighlight(delHl.getAttribute('data-del-hl'));return;}
+    var go=t.closest('[data-go]');
+    if(go){
+      document.body.classList.remove('toc-open');
+      var fab=document.getElementById('tocFab');if(fab)fab.setAttribute('aria-expanded','false');
+      var label=document.getElementById('tocFabLabel');if(label)label.textContent='☰ সূচিপত্র';
+      var hlId=go.getAttribute('data-go-hl');
+      var mark=hlId?document.querySelector('mark.hl[data-hl="'+hlId+'"]'):null;
+      var target=mark||document.getElementById(go.getAttribute('data-go'));
+      if(target){
+        target.scrollIntoView({behavior:'smooth',block:mark?'center':'start'});
+        if(mark){mark.classList.add('search-flash-el');
+          setTimeout(function(){mark.classList.remove('search-flash-el');},2600);}
+      }
+    }
+  });
+  // খোঁজার ঘরে Enter = প্রথম ফলাফলে যাও
+  [['bookSearch','searchResults'],['drawerSearch','drawerResults']].forEach(function(pair){
+    var input=document.getElementById(pair[0]);if(!input)return;
+    input.addEventListener('keydown',function(e){
+      if(e.key!=='Enter')return;
+      var first=document.querySelector('#'+pair[1]+' .search-hit-btn');
+      if(first){e.preventDefault();first.click();}
+    });
+  });
+  renderSaved();
 })();
 </script>
 </body>

@@ -21,6 +21,7 @@ No install, no sign-up — open the link and start reading or listening, on phon
 - **প্রতি অধ্যায়ে কুইজ**, সত্যি ঘটনার বক্স, ছবি ও ডায়াগ্রাম
 - **শব্দকোষ ও সোর্স** — প্রতিটি তথ্যের পাশে ছোট করে সূত্র
 - **Timeline Poster** — প্রাচীন যুগ থেকে ২০৩০, এক পেজে পুরো যাত্রা
+- **Phone, tablet, PC — সব স্ক্রিনে** — fully responsive, পড়ার অগ্রগতি save থাকে, বইয়ের ভেতরে search, bookmark ও highlight, অডিওতে speed control ও sleep timer
 
 ## সারসংক্ষেপ · The story in short
 
