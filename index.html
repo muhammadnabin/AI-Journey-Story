@@ -2429,7 +2429,7 @@ document.getElementById('prec').addEventListener('change',sizeCalc);sizeCalc();
   var cur=-1,auto=true,seeking=false,sleepRemain=0,sleepChapter=false;
   var prefs={};
   try{prefs=JSON.parse(localStorage.getItem('aij-player-v1')||'{}')||{};}catch(e){}
-  if(prefs.speed&&speed.querySelector('option[value="'+prefs.speed+'"]'))speed.value=prefs.speed;
+  if(Array.from(speed.options).some(function(option){return option.value===prefs.speed;}))speed.value=prefs.speed;
   if(prefs.auto===false){auto=false;autoBtn.setAttribute('aria-pressed','false');}
   function savePrefs(){try{localStorage.setItem('aij-player-v1',JSON.stringify({speed:speed.value,auto:auto,follow:follow}));}catch(e){}}
   function bnNum(n){return String(n).replace(/\d/g,function(d){return '০১২৩৪৫৬৭৮৯'[d];});}
